@@ -1,0 +1,4 @@
+eu_gmp_noncompliance: 11 documents
+uk_supply_notice: 22 documents
+local-qwen2.5_7b / few_shot: 0 to do, 126 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
+126 documents, 54 with ingredients, 20 linked to 80 UK products (119 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv

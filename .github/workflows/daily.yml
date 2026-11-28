@@ -1,0 +1,71 @@
+# MedSentinel daily update.
+# Every morning: install the AI model, look for new documents, read them, re-rate next
+# month's risk, and save the results back to this repo. Streamlit Cloud notices the new
+# commit and the online dashboard shows the update.
+#
+# Run it by hand any time: GitHub > Actions > "Daily MedSentinel update" > Run workflow.
+
+name: Daily MedSentinel update
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # 06:17 UTC every day (01:17 New York, 06:17 UK)
+  workflow_dispatch:
+
+permissions:
+  contents: write          # lets the job save its results back to the repo
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300   # the first run rates every product; later runs only what changed
+    env:
+      MEDSENTINEL_MODEL: qwen2.5:7b
+      MEDSENTINEL_NUM_CTX: "8192"
+      OLLAMA_MODELS: /home/runner/.ollama/models
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Cache the AI model (saves a 4.7 GB download each day)
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-qwen2.5-7b-v1
+
+      - name: Install Ollama and start it
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true   # use our own server with the cached models
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          sleep 5
+          ollama pull qwen2.5:7b
+
+      - name: Run the daily update
+        run: |
+          set -o pipefail
+          mkdir -p outputs/logs
+          python -u -m medsentinel.daily --provider local --model qwen2.5:7b --collect 2>&1 | tee outputs/logs/daily.log
+
+      - name: Save results to the repo
+        if: always()       # failed runs are saved too, so the dashboard can show what went wrong
+        run: |
+          git config user.name "medsentinel-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data outputs
+          git commit -m "Daily update $(date -u +%F)" || echo "Nothing changed today"
+          git pull --rebase --autostash || true
+          git push

@@ -1,0 +1,6 @@
+method,months,flagged_per_month,precision_any,base_rate_any,lift_any,precision_new,base_rate_new,lift_new,new_caught,new_total,recall_new,episodes_warned,episodes_total,mean_lead_months
+llm_high,18,0.0,,0.2322,,,0.1165,,0,1518,0.0,0,604,
+llm_high_medium,18,6.0,0.4444,0.2322,1.91,0.0577,0.1165,0.5,3,1518,0.002,3,604,1.0
+signal_rule,18,6.0,0.4444,0.2322,1.91,0.0577,0.1165,0.5,3,1518,0.002,3,604,1.0
+mention_rule,18,6.2,0.4324,0.2322,1.86,0.0545,0.1165,0.47,3,1518,0.002,3,604,1.0
+persistence,18,137.0,0.852,0.2322,3.67,,0.1165,,0,1518,0.0,0,604,

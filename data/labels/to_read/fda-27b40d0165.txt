@@ -1,0 +1,225 @@
+FDA warning letter: Pritam International Private Limited
+2026-10-27  https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pritam-international-private-limited-738079-10272026
+================================================================================
+
+WARNING LETTER
+
+Pritam International Private Limited
+MARCS-CMS 738079 — OCTOBER 27, 2026
+
+Delivery Method:
+VIA ELECTRONIC MAIL READ/DELIVERY RECEIPT REQUESTED
+Product:
+Drugs
+Over-the-Counter Drugs
+Recipient:
+Dr. Rahul Mahajan Sr
+General Manager Quality
+Pritam International Private Limited
+
+Khasra No. 138, Raipur Industrial Area
+Bhagwanpur
+Haridwar 247667 Uttarakhand
+India
+
+ (b)(4)
+Issuing Office:
+Center for Drug Evaluation and Research (CDER)
+
+United States
+
+October 27, 2026
+
+WARNING LETTER
+Reference number: 320-27-12
+
+To Dr. Rahul Mahajan:
+
+This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) inspection of your facility and during a review of records submitted from your facility and provides you an opportunity to address them. Promptly address any violations described herein without delay, including ensuring that appropriate resources are allocated to fully address the violations and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory action without further notice.
+
+FDA Review
+
+Violations were identified and documented during review of your drug manufacturing facility, Pritam International Private Limited, FDA Establishment Identifier (FEI) 3020826443. This review was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor quality drugs.
+
+Your facility is registered with the FDA as a manufacturer of over-the-counter (OTC) drug products. FDA has reviewed the records you submitted in response to our April 24, 2026, request for records and other information pursuant to section 704(a)(4) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) for your facility.
+
+FDA Inspection
+
+Violations were also identified and documented during an inspection of your drug manufacturing facility, Pritam International Private Limited, FEI 3020826443 from June 2 to 6, 2026. This inspection was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor quality drugs.
+
+This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211).
+
+Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the FD&C Act, 21 U.S.C. 351(a)(2)(B).
+
+In addition, your “Brush Buddies Cookies ‘n Cream Ice Cream Flavored Toothpaste” is adulterated under section 501(a)(4)(A) as this drug product bears or contains a color additive that is unsafe within the meaning of section 721 of the FD&C Act, 21 U.S.C. 379e. Accordingly, the introduction or delivery for introduction of “Brush Buddies Cookies ‘n Cream Ice Cream Flavored Toothpaste” into interstate commerce is a prohibited act under section 301(a) of the FD&C Act, 21 U.S.C. 331(a).
+
+We reviewed your May 11, 2026, response to our request for records in detail, and your June 25, 2026, response to our Form FDA 483 in detail and acknowledge receipt of your subsequent correspondence.
+
+Violations of the Federal Food, Drug, and Cosmetic Act
+
+The following are violations identified during our inspection and our records review. As a reminder, this is not an all-inclusive list of violations at your facility.
+
+Adulterated within the meaning of section 501(a)(4)(A) of the FD&C Act
+
+Your firm contract manufactures OTC toothpaste and (b)(4) drug products for distribution to the U.S. market. Your toothpaste drug products are indicated for use in both children and adults.
+
+Based on our review of batch records and product labels, your “Brush Buddies Cookies ‘n Cream Ice Cream Flavored Toothpaste” contains the color additive “CI 14720” (also known as Ext. D&C Red No. 10 or Acid Red No. 14 or Food Red 3 or Carmoisine or Azorubine (E122)). In 1966, FDA cancelled the certification and delisted Ext. D&C Red No. 10 due to lack of safety data from any manufacturer. Under 21 CFR 81.30(d), using Ext. D&C Red No.10 after October 4, 1966, results in the drug being adulterated.
+
+Any color additive not explicitly listed as safe for its intended use is deemed unsafe within the meaning of section 721(a) of the FD&C Act. The inclusion of a delisted color additive in your drug product formulation indicates that your quality unit’s review (as required under 21 CFR 211.22) of your raw material qualification process and formulation review procedures are inadequate to ensure that only acceptable ingredients are used in the manufacture of drug products, especially those marketed to children.
+
+In response to this letter, provide:
+
+A risk assessment to review all your drug formulations to ensure the use of appropriate color additives, including any that may use alternate names. For more information, see the webpage for Regulatory Status of Color Additives at https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=ColorAdditives.
+
+Adulterated within the meaning of section 501(a)(2)(B) of the FD&C Act
+
+1. Your firm failed to ensure that laboratory records included complete data derived from all tests necessary to ensure compliance with established specifications and standards (21 CFR 211.194(a)).
+
+You lacked complete and original laboratory data demonstrating that the required testing was performed.
+
+You use (b)(4) as a major component of your drug products. During the inspection, we observed multiple media plates with (b)(4) for (b)(4) samples in your incubator with visible microbiological growth. However, on the next day, during plate reading and result recording, there was no visible microbiological growth on plates labeled as the same samples observed the day before. Additionally, we identified multiple discrepancies between the labeling of the sample identification information handwritten on the exterior of the plates from one day to the subsequent day.
+
+Microbiological monitoring and testing are essential quality control steps that are integral to ensure raw materials are adequate for use. Such programs provide critical information on the state of control of the manufacturing operation. Substitution of unreliable or false results fundamentally compromises a facility’s ability to identify risks to the drug product.
+
+In your response, you indicate that an investigation into the falsified results concluded that the “… transposition of plates …” was a deliberate but isolated act by the microbiologist to circumvent your procedure. You state that you retrained the microbiologists to recognize when a plate should be considered Too Numerous To Count (TNTC), introduced a tamper evident seal for the plate, implemented color coding to differentiate the negative control plate from the product or component sample, and mandated that all microbiological plate reading must be performed by two analysts concurrently prior to data entry.
+
+Your response is inadequate since you fail to address the severity of the observed data integrity violation for the falsification and alteration of the microbiological test results. Your proposed corrective actions address the data integrity breaches as isolated procedural gaps rather than as evidence of a systemic breakdown in quality unit (QU) oversight and a deficient quality culture.
+
+Your response does not address the fundamental failure of your QU to ensure the integrity and completeness of all data related to your drug manufacturing operations, nor does it include an adequate assessment of the potential impact on the quality of drug products already distributed to the U.S. market. Furthermore, your response lacks a sufficient comprehensive evaluation of your QU’s capabilities to fulfill all required quality-related functions.
+
+Microbiological testing, an essential quality control step, is integral in preventing distribution of unsafe products. Integrity of data is fundamentally compromised when there is a failure to record or maintain complete and accurate records of test results or conditions associated with drug testing. Furthermore, the lack of reliable data compromises the QU’s ability to exercise its function of ensuring compliance with applicable standards.
+
+In response to this letter, provide:
+
+A comprehensive, independent assessment of your laboratory practices, procedures, methods, equipment, documentation, supervisory oversight, and analyst competencies. Based on this review, provide a detailed plan to remediate and evaluate the effectiveness of your laboratory system.
+A comprehensive, independent assessment of documentation systems used throughout your manufacturing and laboratory operations to determine where documentation practices are insufficient. Include a detailed Corrective Action and Preventive Action (CAPA) plan that comprehensively remediates your firm’s documentation practices to ensure you retain attributable, legible, complete, original, accurate, contemporaneous (ALCOA) records throughout your operation.
+A comprehensive CAPA, overseen by a qualified consultant, for handling microbiological sampling media to ensure robust and reliable data. Establish a system that ensures uninterrupted and uncompromised custody, with full reconciliation of all microbiological samples, including but not limited to:
+o unique labeling of each sample
+o signatures of all staff who handle the sample
+o complete tracking of sample integrity and custody
+o date and time of each activity (e.g., sample collection, transport, delivery, incubation, removal from incubator)
+o digital time-stamped photos of all plates at the time of plate reading
+o laboratory tools (e.g., magnification, appropriate light) and methods that optimize visibility and detectability of colonies on plates
+o signatures of personnel performing reading of microbial counts
+o provisions for verifications and routine quality assurance oversight
+
+2. Your firm failed to conduct at least one test to verify the identity of each component of a drug product. Your firm also failed to validate and establish the reliability of your component supplier’s test analyses at appropriate intervals (21 CFR 211.84(d)(1) and 211.84(d)(2)).
+
+You failed to perform adequate identity testing for each component lot used in the production of your OTC drug products. You relied on the certificates of analysis (COAs) from your suppliers and failed to establish the reliability of each of your suppliers’ COA for component specifications and characteristics.
+
+Products Contain Ingredients at Risk for Diethylene Glycol or Ethylene Glycol (DEG or EG) Contamination
+
+You manufacture multiple toothpaste drug products (intended for adults and children) that contain sorbitol solution. You failed to adequately test your incoming components at high risk of DEG and EG contamination for identity before using them to manufacture your drug products. For example, during the inspection, you provided our investigators with one COA with independent identity testing results, including DEG and EG, out of approximately (b)(4) shipments of sorbitol solution. Identity testing, including DEG and EG, is required for each lot that you receive.
+
+The use of ingredients contaminated with DEG or EG has resulted in various lethal poisoning incidents in humans worldwide. See FDA’s guidance document, Testing of Glycerin, Propylene Glycol, Maltitol Solution, Hydrogenated Starch Hydrolysate, Sorbitol Solution, and Other High-Risk Drug Components for Diethylene Glycol and Ethylene Glycol, to help you meet the CGMP requirements when manufacturing drugs containing ingredients at high-risk for DEG or EG contamination at https://www.fda.gov/media/167974/download.
+
+In your response, you proposed modifying the receipt of drums and tanker trucks of the sorbitol solution component to perform identity testing prior to use in manufacturing. You also indicated that you would perform destructive testing of all finished drug product reserve (control) samples.
+
+Your response is inadequate. You did not provide any additional evidence that sorbitol solution had been properly tested to confirm identity prior to use. Furthermore, you did not address whether identity testing is performed for other potential high-risk components (such as glycerin and polyethylene glycol).
+
+Without appropriate testing of components and ingredients, you cannot ensure the quality and safety of your drug products. Without adequate testing and confirmation of reliability of supplier and external laboratory testing results, you lack scientific evidence that the components or drug products conform to appropriate specifications.
+
+In response to this letter, provide:
+
+A commitment to provide DEG and EG test results, no later than 30 calendar days from the date of this letter, from testing retains for all lots of high-risk drug components used in the manufacture of drug products. Alternatively, if a retain of a component lot is unavailable, perform retain sample testing of all implicated finished drug product batches for the presence of DEG and EG.
+A full risk assessment for drug products that are within expiry which contain any ingredient at risk for DEG or EG contamination (including, but not limited to, glycerin). Take prompt and appropriate actions to determine the safety of all lots of the component(s) and any related drug product that could contain DEG or EG, including customer notifications and product recalls for any contaminated lots. Identify additional appropriate CAPA that secure supply chains in the future, including, but not limited to, ensuring that all incoming raw material lots are from fully qualified manufacturers and free from unsafe impurities. Detail these actions in your response to this letter.
+A description of how you will test each component lot for conformity with all appropriate specifications for identity, strength, quality, and purity. If you intend to accept any results from your supplier’s COA instead of testing each component lot for strength, quality, and purity, specify how you will robustly establish the reliability of your supplier’s results through initial validation as well as periodic revalidation. In addition, include a commitment to always conduct at least one specific identity test for each incoming component lot. In the case of glycerin, propylene glycol, and certain additional high-risk components we note that this includes the performance of parts A, B, and C of the United States Pharmacopeia (USP) monograph.
+The chemical quality control specifications you use to test each incoming lot of high-risk drug components to determine acceptability for use in manufacturing.
+A comprehensive, independent review of your material system to determine whether all suppliers of components, containers, and closures, are each qualified and the materials are assigned appropriate expiration or retest dates. The review should also determine whether incoming material controls are adequate to prevent use of unsuitable components, containers, and closures.
+A summary of results obtained from testing all components to evaluate the reliability of the COA from each component manufacturer. Include your SOP that describes this COA validation program.
+
+3. Your firm’s quality control unit failed to exercise its responsibility to ensure drug products manufactured are in compliance with CGMP, and meet established specifications for identity, strength, quality, and purity (21 CFR 211.22).
+
+Your QU failed to exercise its authority and responsibilities over your drug manufacturing operations, including ensuring the data integrity of your records. For example, the QU failed to ensure:
+
+(b)(4) was suitable for its intended use (21 CFR 211.100).
+An adequate training program for your microbiology laboratory employees that objectively evaluated competency and proficiency results to assess training effectiveness (21 CFR 211.25(c)).
+Adequate laboratory controls that include scientifically sound and appropriate specifications, standards, sampling plans, and test procedures (21 CFR 211.160(b)).
+
+For help implementing quality system and risk management approaches to meet the requirements of CGMP regulations 21 CFR, parts 210 and 211, see FDA’s guidance documents Quality Systems Approach to Pharmaceutical CGMP Regulations at https://www.fda.gov/media/71023/download, as well as ICH Q10 Pharmaceutical Quality System at https://www.fda.gov/media/71553/download.
+
+In response to this letter, provide:
+
+A comprehensive assessment and remediation plan to ensure your QU is given the authority and resources to effectively function. The assessment should also include, but not be limited to:
+o A determination of whether procedures used by your firm are robust and appropriate
+o Provisions for QU oversight throughout your operations to evaluate adherence to appropriate practices
+o A complete and final review of each batch and its related information before the QU disposition decision
+o Oversight and approval of investigations and discharging of all other QU duties to ensure identity, strength, quality, and purity of all products
+o Also describe how top management supports quality assurance and reliable operations including, but not limited to, timely provision of resources to proactively address emerging quality issues and to assure a continuing state of control.
+A comprehensive remediation plan for the design, control, and maintenance of the (b)(4) system, including:
+o A comprehensive evaluation of vulnerabilities of (b)(4) system design and control and summarize all deficiencies found in the system. The summary should, at minimum, describe various system characteristics that were assessed for adequacy (system temperature, materials of construction, slope, any identified dead-legs, any stagnant locations, any unsanitary fittings, flow velocity, etc.)
+Your total microbiological count limits to monitor whether this system produces (b)(4) suitable for the intended uses for each of your products.
+A detailed risk assessment addressing the potential effects of the observed (b)(4) system failures on the quality of all drug product lots currently in U.S. distribution. Specify actions that you will take in response to the risk assessment, such as customer notifications and product recalls.
+
+CGMP Consultant Recommended
+
+Based upon the nature of the violations we identified at your firm, you should engage a consultant qualified as set forth in 21 CFR 211.34 to evaluate your operations and to assist your firm in meeting CGMP requirements if your firm intends to resume manufacturing drugs for the U.S. market. The qualified consultant should also perform a comprehensive six-system audit of your entire operation for CGMP compliance and evaluate the completion and efficacy of your CAPA before you pursue resolution of your firm’s compliance status with FDA.
+
+Your use of a consultant does not relieve your firm’s obligation to comply with CGMP. Your firm’s executive management remains responsible for resolving all deficiencies and systemic flaws to ensure ongoing CGMP compliance.
+
+Data Integrity Remediation
+
+Your quality system does not adequately ensure the accuracy and integrity of data to support the safety, effectiveness, and quality of the drugs you manufacture. See FDA’s guidance document Data Integrity and Compliance With Drug CGMP: Questions and Answers for guidance on establishing and following CGMP compliant data integrity practices at https://www.fda.gov/media/119267/download.
+
+We strongly recommend that you retain an independent, qualified third-party consultant to assist in your data integrity remediation. In response to this letter, provide:
+
+A comprehensive investigation into the extent of the inaccuracies and inconsistencies in data, records, and reporting. Your investigation should include:
+o A detailed investigation protocol and methodology; a summary of all laboratories, manufacturing operations, and systems to be covered by the assessment; and a justification for any part of your operation that you propose to exclude.
+o Interviews of current and former employees to identify the nature, scope, and root cause of data inaccuracies. We recommend that these interviews be conducted by a qualified third party.
+o An assessment of the extent of data integrity deficiencies at your facility. Identify omissions, alterations, deletions, record destruction, non-contemporaneous record completion, and other deficiencies.
+Describe all parts of your facility’s operations in which you discovered data integrity deficiencies.
+o A comprehensive retrospective evaluation of the nature of the testing data integrity deficiencies. We recommend that a qualified third party with specific expertise in the area where potential breaches were identified should evaluate all occurrences.
+A current risk assessment of the potential effects of the observed failures on the quality of your drugs. Your assessment should include analyses of the risks to patients caused by the release of drugs affected by a data integrity event and analyses of the risks posed by ongoing operations.
+A management strategy for your firm that includes the details of your global CAPA plan. Your strategy should include:
+o A detailed corrective action plan that describes how you intend to ensure the reliability and completeness of all data, including analytical data, manufacturing records, and all data submitted to FDA.
+o A comprehensive description of the root causes of each data integrity deviation, including evidence that the scope and depth of the current action plan is commensurate with the findings of the investigation and risk assessment. Indicate whether individuals responsible for the data integrity breaches remain able to influence CGMP-related or drug application data at your firm.
+o Interim measures describing the actions you have taken or will take to ensure the quality of your drugs and protect patients, such as notifying your customers, recalling product(s), conducting additional testing, adding lots to your stability programs to assure stability, drug application actions, and enhanced complaint monitoring.
+o Long-term measures describing any remediation efforts and enhancements to procedures, processes, methods, controls, systems, management oversight, and human resources (e.g., training, staffing improvements) designed to ensure the integrity of your company’s data.
+o A commitment to have a qualified consultant conduct extensive annual audits, for at least two years, to assist in evaluating CAPA effectiveness after you have executed your data integrity remediation protocol.
+o Inform FDA if you will be hiring a chief integrity officer who is fully empowered to receive anonymous complaints from employees reporting data integrity concerns and with the authority to ensure any potential breach is promptly investigated (by an independent quality assurance function, along with expertise from outside entities whenever needed).
+o A status report for any of the above activities already underway or completed.
+
+Drug Recall
+
+On September 1, 2026, FDA held a teleconference with you recommending you remove your toothpaste drug products within expiry from the U.S. market.
+
+On September 10, 2026, you issued a voluntary recall of all toothpaste drug products within expiry that were shipped between September 2024 and August 2026 currently in distribution in the United States. This recall included the “Brush Buddies Cookies ‘n Cream Ice Cream Flavored Toothpaste” that contained a cancelled color additive.
+
+The recall was posted to the FDA’s Enforcement Report website at: https://www.accessdata.fda.gov/scripts/ires/?Event=99849.
+
+Revocation of FD&C Red No. 3
+
+FDA revoked the authorization for the use of FD&C Red No. 3. We recommend manufacturers review their drug product formulations. Manufacturers who use FD&C Red No. 3 in ingested drugs will have until January 18, 2028, to reformulate their products. For more information see https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no-3-food-and-ingested-drugs.
+
+Conclusion
+
+You are responsible for investigating and determining the root causes of any violations and implementing corrective and preventative measures to ensure future and sustained compliance so that these violations and any others do not occur.
+
+FDA placed all drugs and drug products offered for import into the United States from your firm on Import Alert 66-40 on September 3, 2026.
+
+FDA may withhold approval of new applications or supplements listing your firm as a drug manufacturer until any violations are completely addressed and we confirm your compliance with CGMP. We may re-inspect to verify that you have completed corrective actions to any violations.
+
+Failure to address any violations may also result in the FDA continuing to refuse admission of articles manufactured at Pritam International Private Limited located at Khasra No. 138, Raipur Industrial Area, Bhagwanpur in Haridwar, India into the United States under section 801(a)(3) of the FD&C Act, 21 U.S.C. 381(a)(3). Articles under this authority that appear to be adulterated may be detained or refused admission, in that the methods and controls used in their manufacture do not appear to conform to CGMP within the meaning of section 501(a)(2)(B) of the FD&C Act, 21 U.S.C. 351(a)(2)(B).
+
+Send your written response to CDER-OC-OMQ-Communications@fda.hhs.gov within fifteen (15) business days of receipt of this letter. Identify your written response with FEI 3020826443 and ATTN: Frank Wackes in the subject line of the email.
+
+If you have information that you believe demonstrates that your products are not in violation of the FD&C Act and FDA regulations, include that information for our consideration.
+
+FDA posts warning letters to www.FDA.gov.
+
+Sincerely,
+/S/
+
+Francis Godwin
+Director
+Office of Manufacturing Quality
+Office of Compliance
+Center for Drug Evaluation and Research
+U.S. Food and Drug Administration
+
+cc:
+Liberty Management Group Ltd., US agent
+Email: (b)(4)
+
+Mr. Pratam Singh, Plant Head, Pritam International Private Limited
+Email: (b)(4)

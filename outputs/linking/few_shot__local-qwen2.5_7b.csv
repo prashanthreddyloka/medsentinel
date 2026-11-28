@@ -1,0 +1,120 @@
+doc_id,date,source,ingredient,product,method
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 100mg tablets,rule
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 150mg tablets,rule
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 200mg tablets,rule
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 20mg/ml oral suspension sugar free,rule
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 25mg tablets,rule
+uk_sup-6441804a9c,2025-02-10,uk_supply_notice,quetiapine,Quetiapine 300mg tablets,rule
+uk_sup-582e4a648c,2026-03-30,uk_supply_notice,chlordiazepoxide,Chlordiazepoxide 10mg capsules,rule
+uk_sup-582e4a648c,2026-03-30,uk_supply_notice,chlordiazepoxide,Chlordiazepoxide 5mg capsules,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 1.25mg capsules,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 1.25mg tablets,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 10mg capsules,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 10mg tablets,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 2.5mg capsules,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 2.5mg tablets,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 2.5mg/5ml oral solution sugar free,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 5mg capsules,rule
+uk_sup-7224415c13,2026-04-23,uk_supply_notice,ramipril,Ramipril 5mg tablets,rule
+fda-29f376385f,2026-07-02,fda_warning_letter,epinephrine,"Adrenaline (base) 150micrograms/0.15ml (1 in 1,000) solution for injection pre-filled disposable devices",rule
+uk_sup-b9e7ca2cfe,2026-07-03,uk_supply_notice,oxcarbazepine,Oxcarbazepine 150mg tablets,rule
+uk_sup-b9e7ca2cfe,2026-07-03,uk_supply_notice,oxcarbazepine,Oxcarbazepine 600mg tablets,rule
+uk_sup-0f6e2fde2c,2026-07-07,uk_supply_notice,sodium valproate,Sodium valproate 200mg/5ml oral solution sugar free,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,latanoprost,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,latanoprost,Latanoprost 50micrograms/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops 0.4ml unit dose preservative free,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Brinzolamide 10mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops 0.2ml unit dose preservative free,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Timolol 0.25% Eye Drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Timolol 0.25% eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Timolol 0.5% eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Travoprost 40micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-38379e9c16,2026-07-09,uk_supply_notice,timolol,Travoprost 40micrograms/ml / timolol 5mg/ml eye drops,rule
+uk_sup-526a2bc5e7,2026-07-23,uk_supply_notice,nifedipine,Nifedipine 10mg capsules,rule
+uk_sup-526a2bc5e7,2026-07-23,uk_supply_notice,nifedipine,Nifedipine 5mg capsules,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac 100mg suppositories,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac diethylammonium 1.16% gel,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac potassium 50mg tablets,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac sodium 100mg modified-release tablets,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac sodium 50mg gastro-resistant tablets,rule
+uk_sup-5cf02a8afb,2026-07-30,uk_supply_notice,diclofenac,Diclofenac sodium 75mg modified-release tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,sildenafil citrate,Sildenafil 100mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,sildenafil citrate,Sildenafil 25mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,sildenafil citrate,Sildenafil 50mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,tadalafil,Tadalafil 10mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,tadalafil,Tadalafil 2.5mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,tadalafil,Tadalafil 20mg tablets,rule
+fda-b8421ec6c5,2026-08-18,fda_warning_letter,tadalafil,Tadalafil 5mg tablets,rule
+uk_sup-6505b07bdf,2026-08-25,uk_supply_notice,beclometasone dipropionate,Beclometasone 50micrograms/dose nasal spray,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 150mg modified-release capsules,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 150mg modified-release tablets,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 225mg modified-release capsules,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 300mg modified-release tablets,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 37.5mg modified-release tablets,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 37.5mg tablets,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 75mg modified-release capsules,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 75mg modified-release tablets,rule
+uk_sup-8f806e3e5f,2026-08-26,uk_supply_notice,venlafaxine,Venlafaxine 75mg tablets,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 1.25mg capsules,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 1.25mg tablets,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 10mg capsules,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 10mg tablets,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 2.5mg capsules,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 2.5mg tablets,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 2.5mg/5ml oral solution sugar free,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 5mg capsules,rule
+uk_sup-393474eb47,2026-09-07,uk_supply_notice,ramipril,Ramipril 5mg tablets,rule
+fda-eee9131461,2026-09-14,fda_warning_letter,methadone hcl,Methadone 5mg tablets,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,betamethasone,Betamethasone 0.1% ear/eye/nose drops,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,betamethasone,Betamethasone 500microgram soluble tablets sugar free,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,betamethasone,Betamethasone valerate 0.1% cream,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,betamethasone,Calcipotriol 0.005% / Betamethasone dipropionate 0.05% gel,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,betamethasone,Calcipotriol 0.005% / Betamethasone dipropionate 0.05% ointment,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone,Dexamethasone (base) 3.3mg/1ml solution for injection ampoules,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone,Dexamethasone 0.1% eye drops 0.3ml unit dose preservative free,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone,Dexamethasone 2mg tablets,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone,Dexamethasone 500microgram tablets,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone sodium phosphate,Dexamethasone (base) 3.3mg/1ml solution for injection ampoules,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone sodium phosphate,Dexamethasone 0.1% eye drops 0.3ml unit dose preservative free,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone sodium phosphate,Dexamethasone 2mg tablets,rule
+eu_gmp-2431ebff4d,2026-09-21,eu_gmp_noncompliance,dexamethasone sodium phosphate,Dexamethasone 500microgram tablets,rule
+fda-7c85e9b8e4,2026-09-22,fda_warning_letter,famotidine,Famotidine 20mg tablets,rule
+fda-7c85e9b8e4,2026-09-22,fda_warning_letter,famotidine,Famotidine 40mg tablets,rule
+fda-7c85e9b8e4,2026-09-22,fda_warning_letter,lidocaine,Lidocaine 2% cream,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,amlodipine,Amlodipine 2.5mg tablets,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,lacidipine,Lacidipine 2mg tablets,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,lacidipine,Lacidipine 4mg tablets,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,lercanidipine,Lercanidipine 10mg tablets,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,lercanidipine,Lercanidipine 20mg tablets,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,nifedipine,Nifedipine 10mg capsules,rule
+uk_sup-c225f339e7,2026-10-06,uk_supply_notice,nifedipine,Nifedipine 5mg capsules,rule
+uk_sup-39714257b3,2026-10-12,uk_supply_notice,estradiol,Estradiol 10microgram pessaries,rule
+uk_sup-39714257b3,2026-10-12,uk_supply_notice,estradiol,Estradiol 1mg tablets,rule
+uk_sup-39714257b3,2026-10-12,uk_supply_notice,estradiol,Estradiol 2mg tablets,rule
+uk_sup-9639c31312,2026-10-19,uk_supply_notice,cilostazol,Cilostazol 100mg tablets,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,latanoprost 50micrograms/ml / timolol 5mg/ml,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops 0.4ml unit dose preservative free,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Brinzolamide 10mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops 0.2ml unit dose preservative free,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Timolol 0.25% Eye Drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Timolol 0.25% eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Timolol 0.5% eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Travoprost 40micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 2.5mg/ml,Travoprost 40micrograms/ml / timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops 0.4ml unit dose preservative free,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Brinzolamide 10mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops 0.2ml unit dose preservative free,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Timolol 0.25% Eye Drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Timolol 0.25% eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Timolol 0.5% eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Travoprost 40micrograms/ml / Timolol 5mg/ml eye drops,rule
+uk_sup-500d5a767d,2026-11-11,uk_supply_notice,timolol 5mg/ml,Travoprost 40micrograms/ml / timolol 5mg/ml eye drops,rule

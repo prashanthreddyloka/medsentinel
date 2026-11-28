@@ -1,0 +1,132 @@
+Italian Medicines Agency
+
+Report No: IT/NCR/API/01/2025
+
+STATEMENT OF NON-COMPLIANCE WITH GMP
+
+Exchange of information between National Competent Authorities (NCAs) of the EEA following the discovery of serious GMP non-compliance at a manufacturer(1)
+
+Part 1
+
+Issued following an inspection in accordance with
+Art. 111(7) of Directive 2001/83/EC as amended
+
+
+The competent authority of Italy confirms the following:
+
+The manufacturer: Ningxia Taiyicin Biotech Co. Ltd.
+
+Site address:	No 1 Pacific Road, Nuanquan Economic Zone, Yinchuan City, 750205, China
+
+OMS Organisation Id. / OMS Location Id.: ORG-100042180 / LOC-100069613
+
+
+
+
+
+
+From the knowledge gained during inspection of this manufacturer, the latest of which was conducted on  2025-08-22 , it is considered that  it does not comply with the Good Manufacturing Practice  requirements referred to in
+
+The principles of GMP for active substances referred to in Article 47 of Directive 2001/83/EC and an appropriate level of GMP as referred to in Article 46(f) of Directive 2001/83/EC.
+
+
+
+Note to receiving authorities: Please contact the issuing authority within 20 working days in case there are critical(2) medicinal products potentially affected by this statement. .
+
+Manufacturing Authorisation Holders directly affected by this statement have failed to comply with their obligations under Art. 46 of Directive 2001/83/EC or Art. 93(1)(j) to (l) of Regulation (EU) 2019/6 and as a consequence the Qualified Person referred to in Art. 48 of Directive 2001/83/EC and Art. 97(1) of Regulation (EU) 2019/6 is unable to perform the batch certification referred to in Art. 51 of Directive 2001/83/EC and Art. 97 (6) and (7) of Regulation (EU) 2019/6.
+
+In exceptional circumstances there may be no objection to the Qualified Person certifying affected batches thereby allowing their release provided all of the following conditions are fulfilled:
+
+Batch certification is performed in order to maintain supply of critical medicinal products only.
+A documented risk assessment has been performed by, or on behalf of, the Qualified Person and additional actions have been implemented by the manufacturing and/or batch release site to mitigate the risks posed by the non-compliance. Note: Repeated testing alone is not normally sufficient risk mitigation but, together with other actions, can form part of a strategy commensurate with the nature and the level of risk.
+A thorough risk-benefit evaluation has been performed for the acceptance of risk and a report prepared that takes full account of the nature of the non-compliance with the involvement of:
+The Manufacturing Authorisation Holder and the Qualified Person of the site responsible for batch certification.
+The manufacturing site subject to this Statement of Non-Compliance, if different from the above.
+The relevant Marketing Authorisation Holder(s).
+
+The report has been shared with the National Competent Authorities of the countries in which distribution of the affected batches is anticipated and that any comments from those authorities have been taken into account.
+
+Written confirmation has been obtained from the National Competent Authorities in whose territories the affected batches are intended to be distributed that the product is considered critical on its territory, and that there is no objection to distribution.
+The Supervisory Authority has been informed, if different from the above, and it has not suspended or revoked the relevant Manufacturing Authorisation.
+The affected Marketing Authorisations have not been revoked or suspended.
+Any further conditions imposed by the Supervisory Authority and other involved National Competent Authorities are met.
+
+
+__________________________________________________________________________________________________________________________
+(1) The statement of non-compliance referred to in paragraph 111(7) of Directive 2001/83/EC and Art. 94(2) of Regulation (EU) 2019/6, as amended, is also applicable to importers.
+(2) See Appendix 3 of the relevant procedure in the Compilation of Union Procedures. .
+
+
+
+
+Part 2
+
+Human Medicinal Products
+
+
+1 NON-COMPLIANT MANUFACTURING OPERATIONS
+1.4  Other products or manufacturing activity
+   1.4.1  Manufacture of
+           1.4.1.3  Other: Active substance(en)
+
+
+
+
+Manufacture of active substance. Names of substances subject to non-compliant:
+LINCOMYCIN HYDROCHLORIDE(en)
+
+3. NON-COMPLIANT MANUFACTURING OPERATIONS - ACTIVE SUBSTANCES
+
+Active Substance:LINCOMYCIN HYDROCHLORIDE
+3.3	Manufacturing of Active Substance using Biological Processes
+ 	
+3.3.1  Fermentation
+3.3.3  Isolation / Purification
+
+3.5	General Finishing Steps
+ 	
+3.5.1  Physical processing steps:
+Drying, Blending
+
+3.5.2  Primary Packaging (enclosing / sealing the active substance within a packaging material which is in direct contact with the substance)
+3.5.3  Secondary Packaging (placing the sealed primary package within an outer packaging material or container. This also includes any labelling of the material which could be used for identification or traceability (lot numbering) of the active substance)
+
+3.6	Quality Control Testing
+ 	
+3.6.1  Physical / Chemical testing
+
+Clarifying remarks (for public users):
+Workshop 101, Workshop 201, QC Department This inspection was conducted in the context of EDQM programme.
+
+ 
+
+Part 3
+
+Nature of non-compliance:The inspection was performed in the context of EDQM programme. The not sterile active substance inspected: Lincomycin hydrochloride/CEP 2017-155. During the inspection, 13 deficiencies classified as “Major” were found. The deficiencies raised highlighted an inadequate approach and management of the GMP activities and evidenced important deficiencies in the quality assurance system; in particular, one of the main deficiencies was primarily based on the dilapidated state of the equipment and facilities used for Lincomycin hydrochloride manufacture. Deficiencies were also raised in the management of documentation, traceability of GMP activities, deviations, OOS.
+Action taken/proposed by the NCA:
+
+Recall of batches already released
+Consideration of recall, following NCA assessment of potential quality defects vs. supply restriction. A direct product risk could not be identified, however the nature of the Major deficiencies and the cumulative risk of the deficiencies combined could lead to a low-quality product. Each involved NCA should evaluate following assessment conducted in conjunction with MAHs to recommend a full retest of the active substance and medicinal products manufactured with this active substance. On the basis of the AIFA information, no shortage of the medicinal products containing this active substance is in a real risk. In any case, lack of alternative service providers and risk of shortage should be assessed case by case.
+
+Prohibition of supply
+The company should not supply to the EU market whilst the NCS in is force. A successful reinspection is recommended before market supply is resumed.
+
+Suspension or voiding of CEP (action to be taken by EDQM)
+CEP 2017-155 / Lincomycin hydrochloride has been suspended.
+
+ 
+
+2025-12-04	Name and signature of the authorised person of the Competent Authority of  Italy
+
+
+ 
+
+	
+
+  Confidential
+
+Italian Medicines Agency
+
+Tel: Confidential
+
+Fax: Confidential

@@ -1,0 +1,128 @@
+WARNING LETTER
+
+Guangdong Bangze Medicine Co., Ltd.
+MARCS-CMS 734509 — OCTOBER 26, 2026
+
+Delivery Method:
+VIA ELECTRONIC MAIL READ/DELIVERY RECEIPT REQUESTED
+Reference #:
+320-27-10
+Product:
+Drugs
+Over-the-Counter Drugs
+Recipient:
+Mr. Yongliang Fang
+General Manager
+Guangdong Bangze Medicine Co., Ltd.
+
+No. 300 Shangfang Avenue
+Simapu Town
+Chaonan Qu Shantou Shi Guangdong Sheng, 515149
+China
+
+ (b)(4)
+Issuing Office:
+Center for Drug Evaluation and Research (CDER)
+
+United States
+
+
+
+
+United States
+
+October 26, 2026
+
+WARNING LETTER
+Reference number: 320-27-10
+
+To Mr. Yongliang Fang:
+
+This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your products and records submitted from your facility. Promptly address the violations described herein without delay, including ensuring that appropriate resources are allocated to fully address the violations and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address violations may result in regulatory action without further notice.
+
+FDA Review
+
+Violations were identified and documented during review of your drug manufacturing facility, Guangdong Bangze Medicine Co., Ltd., FDA Establishment Identifier (FEI) 3035364398. This review was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor quality drugs.
+
+Your facility is registered with the FDA as a manufacturer of over-the-counter (OTC) drug products. FDA has reviewed the records you submitted in response to our January 20, 2026, request and subsequent correspondence, for records and other information pursuant to section 704(a)(4) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) for your facility.
+
+This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations, parts 210 and 211 (21 CFR, parts 210 and 211).
+
+Because your methods, facilities, or controls for manufacturing, processing, packing, or holding of drugs as described in your response to our 704(a)(4) request, do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the FD&C Act (21 U.S.C. 351(a)(2)(B)).
+
+Violations of the Federal Food, Drug, and Cosmetic Act
+
+The following are violations identified during our review. As a reminder, this is not an all-inclusive list of violations at your facility.
+
+1. Your firm failed to test samples of each component for identity and conformity with all appropriate written specifications for purity, strength, and quality (21 CFR 211.84(d)(1) and 211.84(d)(2)).
+
+Your firm manufactures OTC drug products including (b)(4). Based on the records and information you provided, you did not demonstrate that you adequately tested the identity, purity, or strength of components used in the manufacture of your drug products. You also relied on your suppliers' certificates of analysis (COA) for (b)(4) without demonstrating the reliability of your suppliers' test analyses at appropriate intervals.
+
+(b)(4)
+
+Your incoming inspection records for your (b)(4) active ingredient failed to include appropriate compendial identity testing, assay, or impurity testing.
+
+You manufacture drugs that contain (b)(4). The use of (b)(4) contaminated with (b)(4) has resulted in various lethal poisoning incidents in humans worldwide. See FDA’s guidance document (b)(4).
+
+(b)(4)
+
+Your incoming inspection records for your (b)(4) component similarly failed to include compendial identity testing and lacked appropriate (b)(4) limit testing. Identity testing for (b)(4) and certain other high-risk drug components includes a limit test in the United States Pharmacopeia (USP) to ensure that the component meets the relevant safety limits for levels of (b)(4).
+
+The use of ingredients contaminated with (b)(4) has resulted in various lethal poisoning incidents in humans worldwide. See FDA’s guidance document (b)(4)
+
+(b)(4)
+
+Based on the records you provided, you did not perform appropriate (b)(4) testing, including (b)(4) testing, on the (b)(4) used to manufacture your drug products. Your (b)(4) specifications reference the Chinese Pharmacopeia rather than USP for (b)(4). Without adequate (b)(4) testing, you do not have scientific evidence that the (b)(4) used as a component in your drug product manufacturing conforms to appropriate specifications.
+
+Component testing is fundamental to quality. Without adequate testing, you do not have scientific evidence that your components conform to appropriate specifications prior to use in the manufacture of your drug products. As a manufacturer, you have a responsibility to sample, test, and examine drug components before use in production to assure adequate quality.
+
+2. Your firm failed to have, for each batch of drug product, appropriate laboratory determination of satisfactory conformance to final specifications for the drug product, including the identity and strength of each active ingredient, prior to release. Your firm also failed to conduct appropriate laboratory testing, as necessary, for each batch of drug product required to be free of objectionable microorganisms (21 CFR 211.165(a) and 211.165(b)).
+
+Based on the records and information you provided, you did not demonstrate that you adequately test your OTC finished drug products prior to release for distribution to the United States. Specifically, the certificate of analyses (COA) that you provided did not include identity, assay, or impurity test results. In addition, the COAs provided also reveal that you lacked appropriate testing for objectionable microorganisms for each batch.
+
+Testing is an essential part of CGMP to ensure that the drug products you manufacture conform to all pre-determined quality attributes appropriate for their intended use. Drug products must be tested for identity and strength of the active ingredient prior to release and distribution. Without adequate testing, you do not have scientific evidence to assure that your drug products conform to appropriate specifications before release.
+
+3. Your firm’s quality unit failed to exercise its responsibility to ensure drug products manufactured are in compliance with CGMP and meet established specifications for identity, strength, quality, and purity (21 CFR 211.22).
+
+The records and information you provided demonstrate that your quality unit (QU) did not effectively exercise its responsibilities to oversee the quality of your drug manufacturing operations. For example, your QU failed to ensure:
+
+The establishment of an adequate, ongoing stability program (21 CFR 211.166(a)).
+Adequate procedures ensuring appropriate production and process controls, including appropriate qualification of the (b)(4) system (21 CFR 211.100(a)).
+
+Your firm’s quality systems are inadequate. For help implementing quality systems and risk management approaches to meet the requirements of CGMP regulations 21 CFR, parts 210 and 211, see FDA’s guidance documents Quality Systems Approach to Pharmaceutical CGMP Regulations at https://www.fda.gov/media/71023/download.
+
+CGMP Consultant Recommended
+
+Based upon the nature of the violations we identified in your response, you should engage a consultant qualified as set forth in 21 CFR 211.34, to evaluate your operations and to assist your firm in meeting CGMP requirements. The qualified consultant should also perform a comprehensive six-system audit of your entire operation for CGMP compliance and evaluate the completion and efficacy of your corrective actions and preventive actions before you pursue resolution of your firm’s compliance status with FDA.
+
+Your use of a consultant does not relieve your firm’s obligation to comply with CGMP. Your firm’s executive management remains responsible for resolving all deficiencies and systemic flaws to ensure ongoing CGMP compliance.
+
+Conclusion
+
+As previously stated, you are responsible for investigating and determining the root causes of any violations and implementing corrective and preventive measures to ensure future and sustained compliance so that these violations and any others do not occur.
+
+FDA placed all drugs and drug products offered for import into the United States from your firm on Import Alert 66-40 on August 7, 2026.
+
+FDA may withhold approval of new applications or supplements listing your firm as a drug manufacturer until any violations are completely addressed and we confirm your compliance with CGMP. We may inspect to verify that you have completed corrective actions to any violations.
+
+Failure to address any violations may also result in the FDA continuing to refuse admission of articles manufactured at Guangdong Bangze Medicine Co., Ltd., No. 300 Shangfang Avenue, Simapu Town, Chaonan District, Shantou, Guangdong, 515149 China, into the United States under section 801(a)(3) of the FD&C Act, 21 U.S.C. 381(a)(3). Articles under this authority that appear to be adulterated may be detained or refused admission, in that the methods and controls used in their manufacture do not appear to conform to CGMP within the meaning of section 501(a)(2)(B) of the FD&C Act, 21 U.S.C. 351(a)(2)(B).
+
+Send your written response to CDER-OC-OMQ-Communications@fda.hhs.gov within fifteen (15) business days of receipt of this letter. Identify your written response with FEI 3035364398 and ATTN: Christopher Jenner in the subject line of the email.
+
+If you have information that you believe demonstrates that your products are not in violation of the FD&C Act and FDA regulations, include that information for our consideration.
+
+FDA posts warning letters to www.FDA.gov.
+
+Sincerely,
+
+/S/
+Francis Godwin
+Director
+Office of Manufacturing Quality
+Office of Compliance
+Center for Drug Evaluation and Research
+U.S. Food and Drug Administration
+
+Cc: Registered U.S. Agent
+Frosa Technology, LLC
+(b)(4)

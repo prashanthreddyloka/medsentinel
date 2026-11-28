@@ -29,7 +29,8 @@ import traceback
 from datetime import date, datetime
 from pathlib import Path
 
-from . import assess, config, extract, link
+from . import assess, config, extract, link, prices, structured
+from .documents import read_documents
 from .llm import LLM
 from .months import add_months
 
@@ -83,30 +84,39 @@ def forecast_month(today: date | None = None) -> str:
     return add_months(f"{today.year:04d}-{today.month:02d}", 1)
 
 
-def collect_new() -> str:
-    """Best effort: new FDA letters since the newest one we have, plus hand-saved notices."""
+def collect_new(since: str = "2025-01-01") -> str:
+    """Best effort for every source: a failing website is logged and the run carries on."""
     import pandas as pd
 
-    from . import collect_fda, collect_local
-    from .documents import upsert_documents
+    from . import collect_cdsco, collect_ema, collect_fda, collect_local, collect_mhra, collect_openfda
+    from .documents import read_documents, upsert_documents
 
     notes = []
-    try:
+
+    def add(label: str, fetch) -> None:
+        try:
+            docs = fetch()
+            added, _ = upsert_documents(config.DOCUMENTS, docs)
+            notes.append(f"{label}: {added} new")
+        except Exception as e:
+            notes.append(f"{label} failed ({type(e).__name__}: {str(e)[:120]})")
+        print(f"  {notes[-1]}")
+
+    def fda_letters():
         old = pd.read_csv(collect_fda.LISTING_CSV, dtype=str).fillna("") if collect_fda.LISTING_CSV.exists() else pd.DataFrame()
-        since = old["letter_date"].max() if len(old) else "2025-01-01"
-        new = collect_fda.listing_from_web(since)
+        start = old["letter_date"].max() if len(old) else since
+        new = collect_fda.listing_from_web(start)
         merged = pd.concat([old, new], ignore_index=True) if len(old) else new
         collect_fda.save_listing(merged, since=None)
-        docs = collect_fda.fetch_letters(since=since, limit=None)
-        added, _ = upsert_documents(config.DOCUMENTS, docs)
-        notes.append(f"FDA: {added} new letters")
-    except Exception as e:  # the FDA site sometimes refuses automated requests
-        notes.append(f"FDA collection failed ({type(e).__name__}: {e}); continuing with existing letters")
-    try:
-        added, _ = upsert_documents(config.DOCUMENTS, collect_local.collect())
-        notes.append(f"saved notices: {added} new")
-    except Exception as e:
-        notes.append(f"saved notices failed ({type(e).__name__}: {e})")
+        return collect_fda.fetch_letters(since=start, limit=None)
+
+    known = {d.doc_id for d in read_documents(config.DOCUMENTS)}
+    add("FDA warning letters", fda_letters)
+    add("openFDA shortages and recalls", lambda: collect_openfda.collect(since))
+    add("MHRA alerts", lambda: [d for d in collect_mhra.collect(since, known) if d.doc_id not in known])
+    add("EMA shortages", lambda: collect_ema.collect(since))
+    add("India CDSCO alerts", lambda: collect_cdsco.collect(since))
+    add("saved notices", collect_local.collect)
     return "; ".join(notes)
 
 
@@ -136,6 +146,11 @@ def main(argv=None):
     p.add_argument("--prompt", default="few_shot")
     p.add_argument("--collect", action="store_true", help="look for new documents first")
     p.add_argument("--lookback", type=int, default=6)
+    p.add_argument("--since", default="2025-01-01", help="oldest documents to collect")
+    p.add_argument("--max-extract", type=int, default=None,
+                   help="most new documents the LLM reads this run (the rest wait for the next run)")
+    p.add_argument("--max-calls", type=int, default=None,
+                   help="most new risk ratings this run (the rest are 'pending' until the next run)")
     p.add_argument("--reuse-run", type=Path, default=None,
                    help="use an existing extraction run (e.g. the Qwen run from Colab) and skip reading "
                         "new documents; useful on a laptop that cannot run the extraction model quickly")
@@ -144,7 +159,8 @@ def main(argv=None):
 
     llm = LLM(args.provider, args.model)
     month = forecast_month()
-    steps = (["collect"] if args.collect else []) + (["extract"] if not args.reuse_run else []) + ["link", "assess", "history"]
+    steps = ((["collect"] if args.collect else []) + ["map"] + (["extract"] if not args.reuse_run else [])
+             + ["link", "assess", "prices", "history"])
     status = Status(steps, {"provider": args.provider, "model": llm.model, "prompt": args.prompt, "forecast_month": month,
                             "extraction": str(args.reuse_run.name) if args.reuse_run else "new"})
     current = None
@@ -152,7 +168,13 @@ def main(argv=None):
         if args.collect:
             current = "collect"
             status.step(current, "running")
-            status.step(current, "done", collect_new())
+            status.step(current, "done", collect_new(args.since))
+
+        current = "map"
+        status.step(current, "running", "structured sources mapped by rules")
+        run_for_map = args.reuse_run or extract.run_path(args.prompt, llm)
+        n = structured.write_structured(run_for_map, read_documents(config.DOCUMENTS))
+        status.step(current, "done", f"{n} structured records mapped (no LLM needed)")
 
         if args.reuse_run:
             run = args.reuse_run
@@ -162,7 +184,9 @@ def main(argv=None):
             status.step(current, "running", "reading new documents")
             run = extract.run_path(args.prompt, llm)
             before = len(extract.already_done(run))
-            extract.main(["--provider", args.provider, "--prompt", args.prompt] + (["--model", args.model] if args.model else []))
+            extract.main(["--provider", args.provider, "--prompt", args.prompt]
+                         + (["--model", args.model] if args.model else [])
+                         + (["--limit", str(args.max_extract)] if args.max_extract else []))
             status.step(current, "done", f"{len(extract.already_done(run)) - before} new documents read")
 
         current = "link"
@@ -175,11 +199,22 @@ def main(argv=None):
 
         current = "assess"
         status.step(current, "running", f"rating risk for {month}")
-        out = assess.run_assessment(run, llm, [month], args.lookback, out_path=live_path(llm))
+        out = assess.run_assessment(run, llm, [month], args.lookback, out_path=live_path(llm),
+                                    max_calls=args.max_calls)
         with out.open(encoding="utf-8") as f:
             rated = list(csv.DictReader(f))
         high = sum(r["risk"] == "high" for r in rated)
-        status.step(current, "done", f"{len(rated)} products rated for {month}, {high} high")
+        pending = sum(r["risk"] == "pending" for r in rated)
+        status.step(current, "done", f"{len(rated)} products for {month}: {high} high"
+                                     + (f", {pending} pending (next run)" if pending else ""))
+
+        current = "prices"
+        status.step(current, "running", "concession history and NHS cost impact")
+        try:
+            prices.main([])
+            status.step(current, "done", "price_impact.csv updated")
+        except Exception as e:  # prices are extra context; never fail the run over them
+            status.step(current, "failed", f"{type(e).__name__}: {e}")
 
         current = "history"
         status.step(current, "running")

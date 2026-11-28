@@ -22,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 300   # the first run rates every product; later runs only what changed
+    timeout-minutes: 300   # budgets below keep a run to roughly 2-3 hours at most; usually far less
     env:
       MEDSENTINEL_MODEL: qwen2.5:7b
       MEDSENTINEL_NUM_CTX: "8192"
@@ -58,7 +58,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p outputs/logs
-          python -u -m medsentinel.daily --provider local --model qwen2.5:7b --collect 2>&1 | tee outputs/logs/daily.log
+          python -u -m medsentinel.daily --provider local --model qwen2.5:7b --collect --max-extract 60 --max-calls 90 2>&1 | tee outputs/logs/daily.log
 
       - name: Save results to the repo
         if: always()       # failed runs are saved too, so the dashboard can show what went wrong

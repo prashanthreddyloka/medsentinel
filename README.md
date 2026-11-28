@@ -136,6 +136,31 @@ sections with an omission marker between them. The evidence check uses the same 
 - The sample contains 67 FDA letters, 11 EMA GMP non-compliance statements and 22 UK
   medicine supply notices. All 100 rows are ready for hand labelling.
 
+## More sources, prices and budgets (added 28 November 2026)
+
+| Source | Module | Collected | Read by |
+| --- | --- | --- | --- |
+| FDA drug shortages | `collect_openfda.py` | openFDA API, daily | rules (`structured.py`) |
+| FDA drug recalls (approved products only) | `collect_openfda.py` | openFDA API, daily | rules |
+| MHRA medicines recalls and notifications | `collect_mhra.py` | GOV.UK search API, daily | LLM |
+| EMA shortages catalogue | `collect_ema.py` | EMA Excel download, daily | rules |
+| India CDSCO failed-batch (NSQ) alerts | `collect_cdsco.py` | CDSCO site when reachable, or PDFs saved in `data/raw/manual/cdsco_nsq/` | rules |
+
+- **Rules for structured data, the LLM for text.** Sources that already state ingredient, company
+  and recall class are mapped by fixed rules. The LLM reads free-text documents and does all risk rating.
+- **No look-ahead.** openFDA and EMA give a shortage's status today. To keep the backtest honest,
+  each shortage counts as a warning on the date it was first published, and its later status is ignored.
+- **Prices** (`prices.py`, `data/processed/price_impact.csv`): concession history for every watched
+  product, plus an estimated extra NHS cost per month = (last concession unit price - normal unit
+  price) x monthly units dispensed in England, from the NHSBSA English Prescribing Dataset.
+- **Suggested actions** are prompts for a pharmacist ("check stock and line up alternatives"),
+  not instructions to stockpile.
+- **Budgets for slow servers.** The daily run reads at most 60 new documents with the LLM
+  (`--max-extract`) and makes at most 90 new risk ratings (`--max-calls`), strongest evidence first.
+  The rest are marked "pending" and done on later days.
+- **Not covered:** China NMPA (Chinese only, no download), Health Canada (login needed),
+  trade and shipping data, and which factory supplies which UK product (not published).
+
 ## Online version (Streamlit Cloud + GitHub Actions)
 
 The dashboard runs online from a private GitHub repo, and updates itself every day:

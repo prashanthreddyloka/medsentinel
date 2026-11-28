@@ -24,7 +24,8 @@ import csv
 import json
 from pathlib import Path
 
-from . import assess, backtest, config, extract, link, results, score
+from . import assess, backtest, config, extract, link, prices, results, score, structured
+from .documents import read_documents
 from .llm import LLM
 
 def oracle_run() -> Path:
@@ -65,7 +66,8 @@ def main(argv=None):
 
     if not args.skip_extract:
         for variant in ("zero_shot", "few_shot"):
-            print(f"\n== 1. extract ({variant}) ==")
+            n = structured.write_structured(extract.run_path(variant, llm), read_documents(config.DOCUMENTS))
+            print(f"\n== 1. extract ({variant}): {n} structured records mapped by rules; the LLM reads the rest ==")
             extract.main(common + ["--prompt", variant])
 
     print("\n== 2. score ==")
@@ -86,7 +88,11 @@ def main(argv=None):
         backtest.main(["--run", str(run), "--watchlist", str(watch),
                        "--lookback", str(args.lookback), "--horizon", str(args.horizon)])
 
-    print("\n== 6. results ==")
+    print("\n== 6. prices and results ==")
+    try:
+        prices.main([])
+    except Exception as e:  # price context is optional; results still build
+        print(f"  prices skipped: {e}")
     results.main([])
 
 

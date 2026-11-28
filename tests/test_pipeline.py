@@ -428,12 +428,13 @@ def test_daily_update_reusing_a_run_and_history(tmp_project, monkeypatch):
     run.write_text(json.dumps({"doc_id": "fda-001", "json_ok": True, "extraction": {
         "ingredients": ["testamol"], "severity": "high", "supply_risk_signal": True}}) + "\n", encoding="utf-8")
     monkeypatch.setattr(daily, "forecast_month", lambda today=None: "2026-12")
+    monkeypatch.setattr(daily.prices, "main", lambda argv=None: None)  # no network in tests
     daily.main(["--provider", "mock", "--reuse-run", str(run)])
     daily.main(["--provider", "mock", "--reuse-run", str(run)])  # same day again: replaces, no duplicates
 
     status = json.loads(daily.status_path().read_text())
     assert status["state"] == "done"
-    assert [s["name"] for s in status["steps"]] == ["link", "assess", "history"]
+    assert [s["name"] for s in status["steps"]] == ["map", "link", "assess", "prices", "history"]
     with daily.history_path().open(encoding="utf-8") as f:
         hist = list(csv.DictReader(f))
     assert len(hist) == 1 and hist[0]["product"] == "Testamol 500mg tablets" and hist[0]["risk"] == "high"
@@ -450,7 +451,7 @@ def test_dashboard_loads_without_errors(tmp_project):
     at = AppTest.from_file(str(app), default_timeout=60)
     at.run()
     assert not at.exception
-    assert [t.label for t in at.tabs] == ["What is this?", "Watchlist", "Evidence feed", "Pipeline monitor", "Results"]
+    assert [t.label for t in at.tabs] == ["What is this?", "Watchlist", "Evidence feed", "Sources & coverage", "Pipeline monitor", "Results"]
 
 
 def test_dashboard_cloud_mode_has_no_run_button(tmp_project, monkeypatch):
@@ -465,3 +466,112 @@ def test_dashboard_cloud_mode_has_no_run_button(tmp_project, monkeypatch):
     assert not at.exception
     assert not [b for b in at.button if b.label == "Run daily update"]
     assert any("run automatically" in h.value for h in at.subheader)
+
+
+# ---------------------------------------------------------------------------------------
+# New sources, rule-based mapping, budgets and prices (record shapes copied from the real APIs)
+# ---------------------------------------------------------------------------------------
+
+from medsentinel import collect_cdsco, collect_ema, collect_mhra, collect_openfda, prices, structured  # noqa: E402
+
+SHORTAGE = {"discontinued_date": "", "update_type": "New", "initial_posting_date": "09/18/2026",
+            "package_ndc": "1-1", "generic_name": "Testamol Tablets", "status": "Current",
+            "openfda": {"substance_name": ["TESTAMOL"]}, "update_date": "09/20/2026",
+            "presentation": "Testamol, Tablet, 500 mg", "company_name": "Example Pharma",
+            "shortage_reason": "Demand increase for the drug"}
+RECALL = {"status": "Ongoing", "city": "Hyderabad", "country": "India", "classification": "Class II",
+          "openfda": {"generic_name": ["FAKEPRAZOLE"], "substance_name": ["FAKEPRAZOLE MAGNESIUM"]},
+          "recalling_firm": "Sample Labs", "recall_number": "D-0001-2027",
+          "product_description": "Fakeprazole delayed-release capsules 20 mg", "product_quantity": "100 bottles",
+          "reason_for_recall": "Failed Dissolution Specifications", "report_date": "20261111"}
+COMPOUNDER = {**RECALL, "openfda": {}, "recall_number": "D-0002-2027"}
+
+
+def test_openfda_shortages_grouped_and_dated_by_first_posting():
+    docs = collect_openfda.shortage_documents([SHORTAGE, {**SHORTAGE, "package_ndc": "1-2"},
+                                                {**SHORTAGE, "initial_posting_date": "01/02/2024"}], "2025-01-01")
+    assert len(docs) == 1 and docs[0].date == "2026-09-18" and docs[0].meta["presentations"] == 2
+    ex = structured.map_document(docs[0])
+    assert ex["ingredients"] == ["testamol"] and ex["severity"] == "high" and ex["supply_risk_signal"]
+
+
+def test_openfda_recalls_skip_compounders_and_map_class():
+    docs = collect_openfda.recall_documents([RECALL, COMPOUNDER], "2025-01-01")
+    assert len(docs) == 1 and docs[0].date == "2026-11-11"
+    ex = structured.map_document(docs[0])
+    assert ex["problem_type"] == "testing_or_quality_control" and ex["severity"] == "medium"
+    assert ex["site_country"] == "India" and ex["ingredients"] == ["fakeprazole magnesium"]
+
+
+def test_ingredient_from_product_names():
+    assert structured.ingredient_from_name("Lorazepam Tablets I.P (1 mg)") == "lorazepam"
+    assert structured.ingredient_from_name("Rivaroxaban For Suspension") == "rivaroxaban"
+    assert structured.recall_problem("Lack of Assurance of Sterility") == "contamination_or_sterility"
+    assert structured.recall_problem("CGMP Deviations") == "process_or_validation"
+
+
+def test_mhra_collect_from_search_api(monkeypatch):
+    pages = [{"results": [
+        {"title": "Class 2 Medicines Recall: Example Ltd, Testamol 500mg tablets, EL(26)A/50",
+         "link": "/drug-device-alerts/x", "description": "Batch recalled.", "issued_date": "2026-11-20"},
+        {"title": "old", "link": "/drug-device-alerts/y", "description": "", "issued_date": "2024-01-01"}]}]
+    monkeypatch.setattr(collect_mhra, "get_json", lambda s, url, params=None, pause=0: (
+        pages.pop(0) if params and "filter_format" in params else {"details": {"body": "<p>Full notice.</p>"}}))
+    monkeypatch.setattr(collect_mhra, "session", lambda: None)
+    docs = collect_mhra.collect("2025-01-01")
+    assert len(docs) == 1 and docs[0].source == "uk_mhra_alert" and "Full notice." in docs[0].text
+
+
+def test_ema_reader_finds_columns_by_meaning():
+    df = pd.DataFrame({"Medicine": ["Testamol EMA"], "Active substance": ["testamol; fakeprazole"],
+                       "Shortage status": ["Ongoing"], "First published date": ["2026-03-04"]})
+    cols = collect_ema.map_columns(list(df.columns))
+    assert {"medicine", "substance", "status", "first_published"} <= set(cols)
+    docs = collect_ema.documents(df, cols, "2025-01-01")
+    assert docs[0].date == "2026-03-04"
+    assert structured.map_document(docs[0])["ingredients"] == ["fakeprazole", "testamol"]
+
+
+def test_cdsco_alert_month_from_file_name():
+    assert collect_cdsco.alert_month("NSQ Alert For The Month of March-2025.pdf") == "2025-03"
+    assert collect_cdsco.alert_month("STATE%20NSQ%20%20June%20-2025.pdf") == "2025-06"
+    assert collect_cdsco.alert_month("random.pdf") is None
+
+
+def test_write_structured_is_idempotent(tmp_project):
+    docs = collect_openfda.recall_documents([RECALL], "2025-01-01")
+    run = config.EXTRACTIONS / "few_shot__x.jsonl"
+    assert structured.write_structured(run, docs) == 1
+    assert structured.write_structured(run, docs) == 0
+    rec = json.loads(run.read_text().splitlines()[0])
+    assert rec["method"] == "structured" and rec["json_ok"]
+
+
+def test_assessment_budget_marks_pending(tmp_project):
+    from medsentinel.llm import LLM
+
+    _write_concessions([("2026-10", "Testamol 500mg tablets"), ("2026-10", "Fakeprazole 20mg capsules")])
+    upsert_documents(config.DOCUMENTS, [
+        Document("a", "fda_recall", "t", "2026-11-01", "", "x", {}),
+        Document("b", "fda_recall", "t", "2026-11-02", "", "x", {})])
+    run = config.EXTRACTIONS / "few_shot__y.jsonl"
+    run.write_text("\n".join(json.dumps({"doc_id": d, "json_ok": True, "extraction": {"ingredients": [i],
+                   "severity": s, "supply_risk_signal": sig}}) for d, i, s, sig in
+                   [("a", "testamol", "high", True), ("b", "fakeprazole", "low", False)]) + "\n", encoding="utf-8")
+    link.main(["--run", str(run)])
+    out = assess.run_assessment(run, LLM("mock"), ["2026-12"], 6, max_calls=1)
+    rows = {r["product"]: r["risk"] for r in csv.DictReader(out.open(encoding="utf-8"))}
+    assert rows["Testamol 500mg tablets"] == "high"          # strongest evidence rated first
+    assert rows["Fakeprazole 20mg capsules"] == "pending"    # over budget: waits for the next run
+
+
+def test_prices_history_and_cost_impact(tmp_project, monkeypatch):
+    _write_concessions([("2026-09", "Testamol 500mg tablets"), ("2026-10", "Testamol 500mg tablets")])
+    (config.OUTPUTS / "watchlists").mkdir(parents=True, exist_ok=True)
+    (config.OUTPUTS / "watchlists" / "w.csv").write_text("month,product,risk\n2026-12,Testamol 500mg tablets,high\n")
+    monkeypatch.setattr(prices, "cost_impact", lambda products, conc, months_back=4: {
+        "Testamol 500mg tablets": {"epd_month": "2026-08", "monthly_quantity": 1000, "normal_unit_price_gbp": 0.01}})
+    row = prices.build(as_of="2026-10")[0]
+    assert row["months_on_concession_24m"] == 2 and row["last_concession_month"] == "2026-10"
+    assert row["concession_unit_price_gbp"] == round(1.0 / 28, 4)   # £1.00 per 28-pack
+    assert row["est_extra_cost_per_month_gbp"] == round((1.0 / 28 - 0.01) * 1000)

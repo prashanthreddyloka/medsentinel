@@ -32,7 +32,29 @@ IS_CLOUD = os.environ.get("MEDSENTINEL_CLOUD") == "1" or Path("/mount/src").exis
 SCHEDULE = "every day at 06:17 UTC"
 RISK_ORDER = {"high": 0, "medium": 1, "low": 2, "invalid": 3}
 SOURCE_NAMES = {"fda_warning_letter": "FDA warning letter", "eu_gmp_noncompliance": "EU inspection failure",
-                "uk_supply_notice": "UK supply notice"}
+                "uk_supply_notice": "UK supply notice", "fda_shortage": "FDA drug shortage",
+                "fda_recall": "FDA drug recall", "uk_mhra_alert": "MHRA recall/alert",
+                "ema_shortage": "EMA shortage", "cdsco_nsq": "India CDSCO failed batch"}
+# How each source is collected and read; shown on the Sources & coverage tab.
+SOURCE_INFO = {
+    "fda_warning_letter": ("Automatic (fda.gov), daily", "Read by the LLM"),
+    "fda_shortage": ("Automatic (openFDA API), daily", "Mapped by rules"),
+    "fda_recall": ("Automatic (openFDA API), daily", "Mapped by rules"),
+    "uk_mhra_alert": ("Automatic (GOV.UK API), daily", "Read by the LLM"),
+    "ema_shortage": ("Automatic (EMA download), daily", "Mapped by rules"),
+    "cdsco_nsq": ("Automatic when the site allows; or PDFs saved by hand", "Mapped by rules"),
+    "eu_gmp_noncompliance": ("Saved by hand", "Read by the LLM"),
+    "uk_supply_notice": ("Saved by hand", "Read by the LLM"),
+}
+NOT_COVERED = [
+    ("China NMPA notices", "Published in Chinese only, with no data download."),
+    ("Health Canada / Drug Shortages Canada", "The data API needs a registered login."),
+    ("Australia TGA shortages", "Not added yet."),
+    ("Trade and shipping disruptions", "No free, reliable data source."),
+    ("Which factory supplies which UK product", "Not published anywhere; the main limit on linking."),
+]
+ACTIONS = {"high": "Check stock and line up alternatives", "medium": "Monitor",
+           "low": "No action", "pending": "Awaiting rating", "invalid": "Check manually"}
 
 st.set_page_config(page_title="MedSentinel", page_icon=":pill:", layout="wide")
 
@@ -127,8 +149,8 @@ def last_update() -> str:
 
 c5.metric("Last pipeline update", last_update())
 
-tab_about, tab_watch, tab_feed, tab_monitor, tab_results = st.tabs(
-    ["What is this?", "Watchlist", "Evidence feed", "Pipeline monitor", "Results"])
+tab_about, tab_watch, tab_feed, tab_sources, tab_monitor, tab_results = st.tabs(
+    ["What is this?", "Watchlist", "Evidence feed", "Sources & coverage", "Pipeline monitor", "Results"])
 
 
 # ----------------------------------------------------------------------------------------
@@ -148,7 +170,8 @@ with tab_about:
             "Nobody connects them to the medicines used in England.")
         st.subheader("What MedSentinel does")
         st.markdown(
-            "1. **Collect** FDA warning letters, EU inspection failure reports and UK medicine supply notices.\n"
+            "1. **Collect** FDA warning letters, shortages and recalls; MHRA recalls; EMA shortages; India's "
+            "failed-batch alerts; EU inspection failures and UK supply notices (Sources & coverage tab).\n"
             "2. **Extract.** A large language model reads each document and fills in a fixed form: "
             "company, country, medicine, problem, severity, supply risk, and an exact quote as evidence.\n"
             "3. **Link** each medicine to the UK products it is sold as (\"ramipril\" to \"Ramipril 10mg capsules\").\n"
@@ -207,11 +230,30 @@ with tab_watch:
         view = view.sort_values(["order", "newest_evidence"], ascending=[True, False])
         st.caption(f"Forecast for {month} to {add_months(month, 2)}, using only documents dated before "
                    f"1 {pd.Timestamp(month + '-01'):%B %Y}. {len(view)} products shown.")
-        st.dataframe(view[["product", "risk", "reasons", "n_evidence", "newest_evidence", "citations_valid"]],
+        price_file = config.PROCESSED / "price_impact.csv"
+        price = load_csv(str(price_file), mtime(price_file))
+        if len(price):
+            view = view.merge(price, on="product", how="left")
+        for col in ("months_on_concession_24m", "last_concession_month", "est_extra_cost_per_month_gbp"):
+            if col not in view.columns:
+                view[col] = ""
+        view["action"] = view["risk"].map(ACTIONS).fillna("")
+        view["extra_cost"] = pd.to_numeric(view["est_extra_cost_per_month_gbp"], errors="coerce")
+        st.dataframe(view[["product", "risk", "action", "reasons", "months_on_concession_24m",
+                           "last_concession_month", "extra_cost", "n_evidence", "newest_evidence",
+                           "citations_valid"]],
                      hide_index=True, width="stretch",
-                     column_config={"product": "Product", "risk": "Risk", "reasons": "Why",
+                     column_config={"product": "Product", "risk": "Risk", "action": "Suggested action",
+                                    "reasons": "Why", "months_on_concession_24m": "Concession months (last 24)",
+                                    "last_concession_month": "Last concession",
+                                    "extra_cost": st.column_config.NumberColumn(
+                                        "Est. extra NHS cost per month", format="£%d",
+                                        help="If a concession at the last concession price were granted again: "
+                                             "(concession price - normal price) x monthly volume in England."),
                                     "n_evidence": "Documents", "newest_evidence": "Newest evidence",
                                     "citations_valid": "Sources checked"})
+        st.caption("Suggested actions are prompts for a pharmacist, not instructions to stockpile: "
+                   "early bulk ordering can itself cause the shortage it tries to avoid.")
 
         run_for_evidence = runs[0] if runs else None
         ex = extractions(run_for_evidence) if run_for_evidence else {}
@@ -290,6 +332,36 @@ with tab_feed:
                                     "problem_type": "Problem", "severity": "Severity",
                                     "supply_risk": "Supply risk",
                                     "url": st.column_config.LinkColumn("Document", display_text="open")})
+
+
+# ----------------------------------------------------------------------------------------
+# Sources & coverage
+# ----------------------------------------------------------------------------------------
+
+with tab_sources:
+    st.subheader("Where the evidence comes from")
+    if len(docs):
+        table = []
+        for src, group in docs.groupby("source"):
+            how, read = SOURCE_INFO.get(src, ("", ""))
+            dates = group["date"][group["date"] != ""]
+            table.append({"Source": SOURCE_NAMES.get(src, src), "Documents": len(group),
+                          "From": dates.min() if len(dates) else "", "To": dates.max() if len(dates) else "",
+                          "Collected": how, "Read": read})
+        st.dataframe(pd.DataFrame(table).sort_values("Documents", ascending=False), hide_index=True, width="stretch")
+        st.caption("\"Mapped by rules\" sources are already structured data (ingredient, company, recall class), "
+                   "so fixed rules convert them; the LLM reads the free-text documents and rates all risk.")
+
+        ex = extractions(runs[0]) if runs else {}
+        countries = pd.Series([(ex.get(d, {}).get("site_country") or "").strip() or "Not stated"
+                               for d in docs["doc_id"]]).value_counts()
+        st.subheader("Countries of the manufacturing sites")
+        stated = countries.drop("Not stated", errors="ignore")
+        st.bar_chart(stated.head(20), horizontal=True, x_label="Documents", y_label="")
+        st.caption(f"{len(stated)} countries named; {int(countries.get('Not stated', 0))} documents do not "
+                   "say where the medicine is made (for example shortage notices).")
+    st.subheader("Not covered yet")
+    st.dataframe(pd.DataFrame(NOT_COVERED, columns=["Source", "Why not"]), hide_index=True, width="stretch")
 
 
 # ----------------------------------------------------------------------------------------

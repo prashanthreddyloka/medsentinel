@@ -23,6 +23,7 @@ import csv
 import hashlib
 import json
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 
 from . import config
@@ -138,7 +139,21 @@ def assess_product(llm: LLM, month: str, product: str, rows: list[dict], extract
     }
 
 
-def run_assessment(run: Path, llm: LLM, months: list[str], lookback: int, out_path: Path | None = None) -> Path:
+def priority(rows: list[dict], extractions: dict[str, dict]) -> tuple:
+    """Rate the strongest evidence first: supply-risk signals, high severity, then newest."""
+    signals = sum(bool(extractions.get(r["doc_id"], {}).get("supply_risk_signal")) for r in rows)
+    high = sum(extractions.get(r["doc_id"], {}).get("severity") == "high" for r in rows)
+    try:
+        newest = date.fromisoformat(rows[-1]["date"]).toordinal()
+    except ValueError:
+        newest = 0
+    return (-signals, -high, -newest)
+
+
+def run_assessment(run: Path, llm: LLM, months: list[str], lookback: int, out_path: Path | None = None,
+                   max_calls: int | None = None) -> Path:
+    """max_calls caps new model calls per run (a slow server's daily budget). Products past the
+    cap are written as risk "pending" and rated on a later run, strongest evidence first."""
     links, extractions = load_links(run), load_extractions(run)
     cache_dir().mkdir(parents=True, exist_ok=True)
     watch_dir().mkdir(parents=True, exist_ok=True)
@@ -154,8 +169,16 @@ def run_assessment(run: Path, llm: LLM, months: list[str], lookback: int, out_pa
     with cache_file.open("a", encoding="utf-8") as cf:
         for month in months:
             ev = evidence_by_product(links, month, lookback)
-            for product, rows in sorted(ev.items()):
+            for product, rows in sorted(ev.items(), key=lambda kv: (priority(kv[1], extractions), kv[0])):
                 key = cache_key(llm, product, rows)
+                if key not in cache and max_calls is not None and calls >= max_calls:
+                    out_rows.append({
+                        "month": month, "product": product, "risk": "pending",
+                        "reasons": "Not rated yet: today's model budget was used on stronger evidence.",
+                        "cited_doc_ids": "", "citations_valid": False, "n_evidence": len(rows),
+                        "evidence_doc_ids": ";".join(r["doc_id"] for r in rows), "newest_evidence": rows[-1]["date"],
+                    })
+                    continue
                 if key not in cache:
                     res = assess_product(llm, month, product, rows, extractions)
                     cache[key] = {"key": key, "first_month": month, **res}
@@ -200,6 +223,7 @@ def main(argv=None):
     p.add_argument("--horizon", type=int, default=3, help="months ahead each forecast covers")
     p.add_argument("--start", default=None, help="first forecast month, YYYY-MM")
     p.add_argument("--end", default=None, help="last forecast month, YYYY-MM")
+    p.add_argument("--max-calls", type=int, default=None, help="cap on new model calls this run")
     args = p.parse_args(argv)
 
     months = default_months(args.run, args.horizon)
@@ -208,7 +232,7 @@ def main(argv=None):
     if args.end:
         months = [m for m in months if m <= args.end]
     print(f"Forecast months: {months[0] if months else '-'} to {months[-1] if months else '-'}")
-    run_assessment(args.run, LLM(args.provider, args.model), months, args.lookback)
+    run_assessment(args.run, LLM(args.provider, args.model), months, args.lookback, max_calls=args.max_calls)
 
 
 if __name__ == "__main__":

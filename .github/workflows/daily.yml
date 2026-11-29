@@ -22,10 +22,14 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 300   # budgets below keep a run to roughly 2-3 hours at most; usually far less
+    timeout-minutes: 240   # the budgets below keep a run to about 1.5 hours at most; usually far less
     env:
       MEDSENTINEL_MODEL: qwen2.5:7b
       MEDSENTINEL_NUM_CTX: "8192"
+      # The free runner for private repos has 2 CPUs and 7 GB of memory. Run 1 model at a time,
+      # at low CPU priority, so GitHub's own runner process never gets starved (that kills the job).
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
       OLLAMA_MODELS: /home/runner/.ollama/models
 
     steps:
@@ -45,12 +49,18 @@ jobs:
           path: /home/runner/.ollama/models
           key: ollama-qwen2.5-7b-v1
 
+      - name: Add swap space (headroom for the 7B model)
+        run: |
+          sudo fallocate -l 6G /extra-swap && sudo chmod 600 /extra-swap
+          sudo mkswap /extra-swap && sudo swapon /extra-swap
+          free -h
+
       - name: Install Ollama and start it
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
           sudo systemctl stop ollama 2>/dev/null || true   # use our own server with the cached models
           mkdir -p "$OLLAMA_MODELS"
-          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          nohup nice -n 19 ollama serve > /tmp/ollama.log 2>&1 &
           sleep 5
           ollama pull qwen2.5:7b
 
@@ -58,7 +68,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p outputs/logs
-          python -u -m medsentinel.daily --provider local --model qwen2.5:7b --collect --max-extract 60 --max-calls 90 2>&1 | tee outputs/logs/daily.log
+          python -u -m medsentinel.daily --provider local --model qwen2.5:7b --collect --max-extract 20 --max-calls 40 2>&1 | tee outputs/logs/daily.log
 
       - name: Save results to the repo
         if: always()       # failed runs are saved too, so the dashboard can show what went wrong

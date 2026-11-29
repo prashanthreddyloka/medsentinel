@@ -1,0 +1,250 @@
+run_date,month,product,risk,reasons,cited_doc_ids,n_evidence,newest_evidence
+2026-11-29,2026-12,Levothyroxine sodium 100microgram tablets,medium,"Multiple recalls due to subpotent drug issues from major manufacturers, indicating potential supply disruptions.",fdarc-4af2aa5caf;fdarc-2df67a13d4,20,2026-10-28
+2026-11-29,2026-12,Levothyroxine sodium 12.5microgram tablets,medium,"Multiple recalls due to subpotent drug issues from major manufacturers, indicating potential supply disruptions.",fdarc-4af2aa5caf;fdarc-2df67a13d4,20,2026-10-28
+2026-11-29,2026-12,Levothyroxine sodium 25microgram tablets,medium,"Multiple recalls due to subpotent drug issues from major manufacturers, indicating potential supply disruptions.",fdarc-4af2aa5caf;fdarc-2df67a13d4,20,2026-10-28
+2026-11-29,2026-12,Levothyroxine sodium 50microgram tablets,medium,"Multiple recalls due to subpotent drug issues from major manufacturers, indicating potential supply disruptions.",fdarc-4af2aa5caf;fdarc-2df67a13d4,20,2026-10-28
+2026-11-29,2026-12,Levothyroxine sodium 75microgram tablets,medium,"Multiple recalls due to subpotent drug issues from major manufacturers, indicating potential supply disruptions.",fdarc-4af2aa5caf;fdarc-2df67a13d4,20,2026-10-28
+2026-11-29,2026-12,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,medium,"Multiple FDA recalls and discontinuations of sodium chloride products indicate ongoing supply issues, though none specifically target the UK product.",fdash-15e35c4d49;fdash-c9915c4c78;fdarc-7216ee15b9;fdarc-7206fab285;fdash-08b6676b98;fdarc-477213cc3b;fdarc-58ea8452f2;fdarc-e2c0a93570;fdarc-218f61a61a;fdarc-d3c79e6ed9;fdarc-df4d928816;fdarc-e0c7e8093f;fdarc-e8638f5215,13,2026-11-11
+2026-11-29,2026-12,Benzoyl peroxide 5% / Clindamycin 1% gel,medium,"Multiple recalls and discontinuation signals for clindamycin phosphate, indicating potential supply issues.",fdash-8a6bf94573;fdarc-4245f53298;fdarc-7f262fa645;fdarc-bf126f1d96;fdarc-f41c0f87bc;fdarc-f6e0fe0b7d,9,2026-10-07
+2026-11-29,2026-12,Lidocaine 2% cream,medium,"Multiple recalls and quality issues reported for lidocaine and lidocaine hydrochloride from US manufacturers, indicating potential supply risks.",fdarc-ea799296b5;fdarc-6acc6790bd;fdarc-6b22ea9890;fdarc-43dd001af1;fdarc-c52215dd03;fda-7c85e9b8e4;fdarc-727eb36d6d,9,2026-11-04
+2026-11-29,2026-12,Clindamycin 150mg capsules,medium,"Multiple recalls due to CGMP deviations by Baxter Healthcare Corporation and a defective container issue by Glenmark Pharmaceuticals Inc., USA.",fdarc-4245f53298;fdarc-7f262fa645;fdarc-bf126f1d96;fdarc-f41c0f87bc;fdarc-f6e0fe0b7d;fdarc-3826a28089,7,2026-10-07
+2026-11-29,2026-12,Cinacalcet 30mg tablets,medium,"There are multiple recalls due to cGMP deviations and quality issues, indicating potential supply problems.",fdarc-551e2491b3;fdarc-793e7cdf11;fdarc-c92461a7da;fdarc-018c359399;fdarc-3b47933ee5;fdarc-e34df6eb2f,7,2026-10-28
+2026-11-29,2026-12,Amlodipine 2.5mg tablets,medium,"There have been multiple recalls and supply disruptions involving amlodipine due to quality control issues, particularly with Ascend Laboratories, LLC.",fdarc-39f0f85fed;fdarc-e33e4700eb;fdarc-33415b51eb;fdarc-c668f25479,6,2026-11-04
+2026-11-29,2026-12,Travoprost 40micrograms/ml / Timolol 5mg/ml eye drops,medium,"Discontinuation of travoprost and supply disruptions of timolol, indicating potential supply issues.",fdash-71f6631409;uk_sup-38379e9c16;uk_sup-500d5a767d,4,2026-11-11
+2026-11-29,2026-12,Travoprost 40micrograms/ml / timolol 5mg/ml eye drops,medium,"Discontinuation of travoprost and ongoing supply disruptions for timolol, indicating potential supply issues.",fdash-71f6631409;uk_sup-500d5a767d,4,2026-11-11
+2026-11-29,2026-12,Olmesartan medoxomil 10mg tablets,medium,"Multiple recalls due to quality control issues at Ascend Laboratories, LLC, indicating ongoing supply risks.",fdarc-39f0f85fed;fdarc-e33e4700eb;fdarc-33415b51eb,4,2026-11-04
+2026-11-29,2026-12,Olmesartan medoxomil 20mg tablets,medium,"Multiple recalls due to quality control issues at Ascend Laboratories, LLC, indicating potential supply problems.",fdarc-39f0f85fed;fdarc-e33e4700eb;fdarc-33415b51eb,4,2026-11-04
+2026-11-29,2026-12,Olmesartan medoxomil 40mg tablets,medium,"Multiple recalls due to quality control issues at Ascend Laboratories, LLC, indicating potential supply problems.",fdarc-39f0f85fed;fdarc-e33e4700eb;fdarc-33415b51eb,4,2026-11-04
+2026-11-29,2026-12,Erythromycin 40mg/ml / Zinc acetate 12mg/ml lotion,medium,"Multiple recalls involving zinc sulfate contamination have been reported, which could affect the supply of the ingredients in the UK product.",fdarc-fef3fc77ab;fdarc-4a05bfe937;fdarc-951a84e2c6;fdarc-9e54c6a2c1,4,2026-10-14
+2026-11-29,2026-12,Hydrocortisone 1% cream,medium,"Two of the documents indicate high severity issues with discontinuation of products containing hydrocortisone, which may affect supply. However, there is no direct signal for the specific product Hydrocortisone 1% cream.",fdash-e78654ad06;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone 1% ointment,medium,"Two of the documents indicate high severity supply risk signals for discontinuation of products containing hydrocortisone, one of which is the active ingredient in Hydrocortisone 1% ointment.",fdash-e78654ad06;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone 10mg tablets,low,No direct supply risk signals for Hydrocortisone 10mg tablets. Recent issues were with different ingredients and companies.,fdash-e78654ad06;fdarc-9a0273cb00;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone 2.5% cream,low,No direct supply risk signals for Hydrocortisone 2.5% cream. Recent issues were with different ingredients and companies.,fdash-e78654ad06;fdarc-9a0273cb00;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone 5mg tablets,low,"Recent FDA shortage and recall notices do not directly impact Hydrocortisone 5mg tablets, and the evidence is not strong enough to indicate a high risk.",fdash-e78654ad06;fdarc-9a0273cb00;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone sodium succinate 100mg powder and solvent for solution for injection vials,medium,A recall due to quality issues and a shortage notice for a related ingredient suggest potential supply problems.,fdarc-9a0273cb00;fdash-606c94a162,3,2026-10-30
+2026-11-29,2026-12,Hydrocortisone sodium succinate 100mg powder for solution for injection vials,medium,"A recall due to testing or quality control issues was reported, indicating potential supply risks. However, there is no direct evidence of supply issues for the specific product.",fdarc-9a0273cb00,3,2026-10-30
+2026-11-29,2026-12,Mycophenolate mofetil 500mg tablets,medium,Two medium severity recalls due to quality issues and a high severity shortage notice.,fdarc-20fde4f1fe;fdarc-381ad81ed0;fdash-2fdbace8cc,3,2026-11-24
+2026-11-29,2026-12,Estradiol 10microgram pessaries,medium,"There are supply disruption issues reported for estradiol products, including a shortage and a supply notice, indicating ongoing supply problems.",uk_sup-39714257b3;emash-20d87253ca,3,2026-11-20
+2026-11-29,2026-12,Estradiol 1mg tablets,medium,"There are supply disruption issues reported for estradiol products, including a shortage and a recall due to defective containers.",uk_sup-39714257b3;doc_id fdarc-1ea2c95736;emash-20d87253ca,3,2026-11-20
+2026-11-29,2026-12,Estradiol 2mg tablets,medium,"There are supply disruption issues reported for estradiol products, including a shortage and a recall issue.",uk_sup-39714257b3;doc_id fdarc-1ea2c95736;emash-20d87253ca,3,2026-11-20
+2026-11-29,2026-12,Ciprofloxacin 250mg tablets,medium,"Two recalls due to process issues at the same manufacturer, indicating potential supply disruptions.",fdarc-931a023b5b;fdarc-e76624e6eb,3,2026-11-11
+2026-11-29,2026-12,Ciprofloxacin 500mg tablets,medium,"Two recalls due to process issues at the same manufacturer, indicating potential supply disruptions.",fdarc-931a023b5b;fdarc-e76624e6eb,3,2026-11-11
+2026-11-29,2026-12,Famotidine 20mg tablets,medium,"There are multiple recalls and warning letters for famotidine from different manufacturers, indicating serious quality issues.",fdarc-7f2b241ccf;fda-7c85e9b8e4;fdarc-8b34ec363c,3,2026-11-11
+2026-11-29,2026-12,Famotidine 40mg tablets,medium,"Two out of three recent recalls involve the ingredient famotidine, indicating serious quality issues.",fdarc-7f2b241ccf;fda-7c85e9b8e4;fdarc-8b34ec363c,3,2026-11-11
+2026-11-29,2026-12,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops,medium,"There are medium severity supply disruption signals for timolol, an ingredient in the product, due to recalls and out-of-stock issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Bimatoprost 300micrograms/ml / Timolol 5mg/ml eye drops 0.4ml unit dose preservative free,medium,"There are medium severity supply disruption signals for products containing timolol, indicating potential supply issues.",uk_sup-38379e9c16;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Brinzolamide 10mg/ml / Timolol 5mg/ml eye drops,medium,"There are multiple supply disruptions and recalls involving timolol, an ingredient in Brinzolamide 10mg/ml / Timolol 5mg/ml eye drops, indicating ongoing supply issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops,medium,"There are medium severity supply disruption signals for products containing timolol, indicating potential supply issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Dorzolamide 20mg/ml / Timolol 5mg/ml eye drops 0.2ml unit dose preservative free,medium,"Multiple supply disruptions and recalls involving timolol, an ingredient in the product, suggest ongoing supply issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Latanoprost 50micrograms/ml / Timolol 5mg/ml eye drops,medium,"There are ongoing supply disruptions for the timolol component, and multiple UK supply notices indicate stockouts, suggesting potential supply problems.",uk_sup-38379e9c16;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Timolol 0.25% Eye Drops,medium,"There are multiple supply disruptions and recalls involving timolol, indicating ongoing supply issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Timolol 0.25% eye drops,medium,"There are multiple supply disruptions and recalls related to timolol, indicating ongoing supply issues.",uk_sup-38379e9c16;fdarc-6bb20e1ec2;uk_sup-500d5a767d,3,2026-11-11
+2026-11-29,2026-12,Timolol 0.5% eye drops,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-11-11
+2026-11-29,2026-12,Cyanocobalamin 50microgram tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-11-04
+2026-11-29,2026-12,Metoclopramide 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-11-04
+2026-11-29,2026-12,Paracetamol 120mg/5ml oral suspension paediatric sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paracetamol 250mg/5ml oral suspension sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paracetamol 500mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paracetamol 500mg effervescent tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paracetamol 500mg soluble tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paracetamol 500mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Tramadol 37.5mg / Paracetamol 325mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,"Clobetasol 500microgram / Neomycin 5mg / Nystatin 100,000units/g cream",pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-23
+2026-11-29,2026-12,"Clobetasol 500microgram / Neomycin 5mg / Nystatin 100,000units/g ointment",pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-23
+2026-11-29,2026-12,Duloxetine 20mg gastro-resistant capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-06-17
+2026-11-29,2026-12,Duloxetine 30mg gastro-resistant capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-06-17
+2026-11-29,2026-12,Duloxetine 40mg gastro-resistant capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-06-17
+2026-11-29,2026-12,Duloxetine 60mg gastro-resistant capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-06-17
+2026-11-29,2026-12,Conjugated oestrogens 300microgram / Medroxyprogesterone 1.5mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-19
+2026-11-29,2026-12,Tadalafil 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-05
+2026-11-29,2026-12,Tadalafil 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-05
+2026-11-29,2026-12,Tadalafil 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-05
+2026-11-29,2026-12,Tadalafil 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-05
+2026-11-29,2026-12,"Adrenaline (base) 150micrograms/0.15ml (1 in 1,000) solution for injection pre-filled disposable devices",pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-16
+2026-11-29,2026-12,Morphine sulfate 10mg/1ml solution for injection ampoules,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-26
+2026-11-29,2026-12,Morphine sulfate 10mg/5ml oral solution,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-26
+2026-11-29,2026-12,Metoprolol 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-11
+2026-11-29,2026-12,Metoprolol 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-11
+2026-11-29,2026-12,Diclofenac 100mg suppositories,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Diclofenac diethylammonium 1.16% gel,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Diclofenac potassium 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Diclofenac sodium 100mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Diclofenac sodium 50mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Diclofenac sodium 75mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-13
+2026-11-29,2026-12,Valsartan 160mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-04
+2026-11-29,2026-12,Valsartan 160mg / Hydrochlorothiazide 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-11-04
+2026-11-29,2026-12,Buprenorphine 2mg sublingual tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Buprenorphine 8mg sublingual tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-10-07
+2026-11-29,2026-12,Paroxetine 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-10-07
+2026-11-29,2026-12,Nifedipine 10mg capsules,medium,"There are two supply disruption notices for nifedipine products, indicating ongoing supply issues.",uk_sup-526a2bc5e7;uk_sup-c225f3339e7,2,2026-10-06
+2026-11-29,2026-12,Nifedipine 5mg capsules,medium,"There are two supply disruption notices for nifedipine products, indicating ongoing supply issues.",uk_sup-526a2bc5e7;uk_sup-c225f3339e7,2,2026-10-06
+2026-11-29,2026-12,"Nystatin 100,000units/ml oral suspension",pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-23
+2026-11-29,2026-12,Prasugrel 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-09
+2026-11-29,2026-12,Prasugrel 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-09
+2026-11-29,2026-12,Ramipril 1.25mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 1.25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 10mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 2.5mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 2.5mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 5mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Ramipril 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-09-07
+2026-11-29,2026-12,Carbamazepine 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-26
+2026-11-29,2026-12,Carbamazepine 100mg/5ml oral suspension sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-26
+2026-11-29,2026-12,Carbamazepine 200mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-08-26
+2026-11-29,2026-12,Sodium valproate 200mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-29
+2026-11-29,2026-12,Ivabradine 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-01
+2026-11-29,2026-12,Ivabradine 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-01
+2026-11-29,2026-12,Ivabradine 7.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-01
+2026-11-29,2026-12,Hydroxocobalamin 1mg/1ml solution for injection ampoules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-20
+2026-11-29,2026-12,Spironolactone 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-20
+2026-11-29,2026-12,Spironolactone 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-20
+2026-11-29,2026-12,Spironolactone 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-20
+2026-11-29,2026-12,Propranolol 160mg modified-release capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-13
+2026-11-29,2026-12,Propranolol 40mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-13
+2026-11-29,2026-12,Propranolol 50mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-13
+2026-11-29,2026-12,Propranolol 80mg modified-release capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-13
+2026-11-29,2026-12,Propranolol 80mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-13
+2026-11-29,2026-12,Metformin 1g / Sitagliptin 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Metformin 1g modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Metformin 1g/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Metformin 500mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Metformin 500mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Metformin 850mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-22
+2026-11-29,2026-12,Ivermectin 10mg/g cream,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-29
+2026-11-29,2026-12,Betamethasone 0.1% ear/eye/nose drops,medium,"A high severity noncompliance issue was reported for the betamethasone ingredient, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Betamethasone 500microgram soluble tablets sugar free,medium,"A high severity noncompliance issue with the betamethasone ingredient supplier has been reported, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Betamethasone valerate 0.1% cream,medium,A high severity noncompliance issue with the betamethasone ingredient supplier may lead to supply disruptions.,eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Calcipotriol 0.005% / Betamethasone dipropionate 0.05% gel,medium,"The company manufacturing betamethasone has a high severity noncompliance issue, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Calcipotriol 0.005% / Betamethasone dipropionate 0.05% ointment,medium,"The company manufacturing the betamethasone ingredient has faced high severity noncompliance issues, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Dexamethasone (base) 3.3mg/1ml solution for injection ampoules,medium,"A high severity noncompliance issue was reported, which could impact supply, though the exact impact is uncertain.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Dexamethasone 0.1% eye drops 0.3ml unit dose preservative free,medium,"A high severity noncompliance issue was reported for the dexamethasone ingredient, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Dexamethasone 2mg tablets,medium,"A high severity noncompliance issue has been reported, which could impact supply, though the exact impact is uncertain.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Dexamethasone 500microgram tablets,medium,"A high severity noncompliance issue has been reported for the dexamethasone ingredient, which could impact supply.",eu_gmp-2431ebff4d,1,2026-09-21
+2026-11-29,2026-12,Rivaroxaban 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivaroxaban 15mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivaroxaban 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivastigmine 1.5mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivastigmine 3mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivastigmine 4.5mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivastigmine 6mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Rivastigmine 9.5mg/24hours transdermal patches,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-18
+2026-11-29,2026-12,Methadone 5mg tablets,medium,"There is a high severity contamination or sterility issue reported for methadone HCl from a manufacturer, which could impact supply.",fda-eee9131461,1,2026-09-14
+2026-11-29,2026-12,Topiramate 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-09
+2026-11-29,2026-12,Topiramate 25mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-09
+2026-11-29,2026-12,Topiramate 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-09
+2026-11-29,2026-12,Topiramate 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,3,2026-09-09
+2026-11-29,2026-12,Sildenafil 100mg tablets,medium,"The FDA placed Shoolin Pharma Chem LLP on an import alert due to contamination or sterility issues, which could impact supply.",fda-b8421ec6c5,1,2026-08-18
+2026-11-29,2026-12,Sildenafil 25mg tablets,medium,"The FDA placed Shoolin Pharma Chem LLP on an import alert due to contamination or sterility issues, which could impact supply.",fda-b8421ec6c5,1,2026-08-18
+2026-11-29,2026-12,Sildenafil 50mg tablets,medium,"The FDA placed Shoolin Pharma Chem LLP on an import alert due to contamination or sterility issues with sildenafil citrate, which could impact supply.",fda-b8421ec6c5,1,2026-08-18
+2026-11-29,2026-12,Doxycycline 100mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-30
+2026-11-29,2026-12,Cetirizine 1mg/ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-29
+2026-11-29,2026-12,Fluticasone 400microgram/unit dose nasal drops,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-27
+2026-11-29,2026-12,Fluticasone furoate 27.5micrograms/dose nasal spray,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-27
+2026-11-29,2026-12,Aspirin 300mg dispersible tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-23
+2026-11-29,2026-12,Aspirin 300mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-23
+2026-11-29,2026-12,Aspirin 75mg dispersible tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-23
+2026-11-29,2026-12,Aspirin 75mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-23
+2026-11-29,2026-12,Aspirin 75mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-23
+2026-11-29,2026-12,Travoprost 40micrograms/ml eye drops,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-07
+2026-11-29,2026-12,Donepezil 10mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Donepezil 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Donepezil 1mg/ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Donepezil 5mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Donepezil 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Memantine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Memantine 10mg/ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Memantine 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-15
+2026-11-29,2026-12,Leflunomide 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-08
+2026-11-29,2026-12,Leflunomide 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-08
+2026-11-29,2026-12,Fludrocortisone 100microgram tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-11
+2026-11-29,2026-12,Atorvastatin 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Atorvastatin 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Atorvastatin 30mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Atorvastatin 40mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Atorvastatin 60mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Atorvastatin 80mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Enalapril 20mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Irbesartan 300mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Losartan 100mg / Hydrochlorothiazide 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Losartan 50mg / Hydrochlorothiazide 12.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-11-04
+2026-11-29,2026-12,Cilostazol 100mg tablets,medium,"There is a medium severity supply disruption signal for cilostazol tablets, indicating potential supply issues.",uk_sup-9639c31312,1,2026-10-19
+2026-11-29,2026-12,Ranolazine 375mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-07
+2026-11-29,2026-12,Ranolazine 500mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-07
+2026-11-29,2026-12,Ranolazine 750mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-07
+2026-11-29,2026-12,Lacidipine 2mg tablets,medium,"There is a medium severity supply disruption notice for lacidipine tablets, indicating out-of-stock issues until early November 2026.",uk_sup-c225f339e7,1,2026-10-06
+2026-11-29,2026-12,Lacidipine 4mg tablets,medium,"There is a medium severity supply disruption signal for lacidipine tablets, indicating potential stockouts. This could impact the supply of 4mg tablets.",uk_sup-c225f339e7,1,2026-10-06
+2026-11-29,2026-12,Lercanidipine 10mg tablets,medium,"There is a medium severity supply disruption notice for lercanidipine ingredients, indicating potential supply issues.",uk_sup-c225f339e7,1,2026-10-06
+2026-11-29,2026-12,Lercanidipine 20mg tablets,medium,"There is a medium severity supply disruption for a related ingredient, lacidipine, which may indicate potential issues for lercanidipine.",uk_sup-c225f339e7,1,2026-10-06
+2026-11-29,2026-12,Amiodarone 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Amiodarone 200mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Pantoprazole 20mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Pantoprazole 40mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Trazodone 100mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Trazodone 150mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Trazodone 50mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Trazodone 50mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Acamprosate 333mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Atropine 1% eye drops,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 150mg modified-release capsules,medium,"There is a medium severity supply disruption signal for venlafaxine, though no specific product is mentioned, which could impact the supply of venlafaxine 150mg modified-release capsules.",uk_sup-8f806e3e5f,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 150mg modified-release tablets,medium,"There is a medium severity supply disruption signal for venlafaxine, though no specific UK supply notice has been issued for this product yet.",uk_sup-8f806e3e5f,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 225mg modified-release capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 300mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 37.5mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 37.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 75mg modified-release capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 75mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Venlafaxine 75mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-26
+2026-11-29,2026-12,Beclometasone 50micrograms/dose nasal spray,medium,"The discontinuation of the key ingredient beclometasone dipropionate will occur shortly before the forecast period, indicating a potential supply issue.",uk_sup-6505b07bdf,1,2026-08-25
+2026-11-29,2026-12,Valsartan 160mg Capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-19
+2026-11-29,2026-12,Valsartan 160mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-19
+2026-11-29,2026-12,Valsartan 40mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-19
+2026-11-29,2026-12,Valsartan 80mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-19
+2026-11-29,2026-12,Dorzolamide 20mg/ml eye drops,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-08-05
+2026-11-29,2026-12,Latanoprost 50micrograms/ml eye drops,medium,"A supply disruption for latanoprost was reported, indicating a medium severity risk.",uk_sup-38379e9c16,1,2026-07-09
+2026-11-29,2026-12,Prednisolone 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 1mg gastro-resistant tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 20mg/application foam enema,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 5mg soluble tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Prednisolone 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,2,2026-07-08
+2026-11-29,2026-12,Oxcarbazepine 150mg tablets,medium,"There is a medium severity supply disruption for Viatris's Oxcarbazepine 150mg tablets, with out-of-stock issues until mid-July 2026.",uk_sup-b9e7ca2cfe,1,2026-07-03
+2026-11-29,2026-12,Oxcarbazepine 600mg tablets,medium,"There is a medium severity supply disruption for a related oxcarbazepine product, indicating potential supply issues.",uk_sup-b9e7ca2cfe,1,2026-07-03
+2026-11-29,2026-12,Fenofibrate micronised 160mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Fenofibrate micronised 200mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Fenofibrate micronised 267mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Fenofibrate micronised 67mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Lacosamide 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Lacosamide 200mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Aripiprazole 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Aripiprazole 15mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Aripiprazole 1mg/ml oral solution,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Aripiprazole 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Aripiprazole 30mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Aripiprazole 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-24
+2026-11-29,2026-12,Budesonide 1mg/2ml nebuliser liquid unit dose vials,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-17
+2026-11-29,2026-12,Telmisartan 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-28
+2026-11-29,2026-12,Telmisartan 40mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-28
+2026-11-29,2026-12,Telmisartan 80mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-10-28
+2026-11-29,2026-12,Olanzapine 10mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 15mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 15mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 2.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 20mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 5mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Olanzapine 7.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-30
+2026-11-29,2026-12,Pyridoxine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-09-09
+2026-11-29,2026-12,Dabigatran etexilate 110mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,5,2026-08-05
+2026-11-29,2026-12,Dabigatran etexilate 150mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,5,2026-08-05
+2026-11-29,2026-12,Hydroxyzine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Hydroxyzine 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-07-01
+2026-11-29,2026-12,Primidone 250mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-17
+2026-11-29,2026-12,Nicotine 21mg/24hours transdermal patches,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-03
+2026-11-29,2026-12,Nicotine 4mg medicated chewing gum sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,1,2026-06-03

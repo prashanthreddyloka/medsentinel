@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "started": "2026-11-28T21:15:15",
-  "finished": null,
+  "state": "done",
+  "started": "2026-11-29T14:59:33",
+  "finished": "2026-11-29T16:47:05",
   "meta": {
     "provider": "local",
     "model": "qwen2.5:7b",
@@ -13,32 +13,44 @@
     {
       "name": "collect",
       "status": "done",
-      "detail": "FDA collection failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html); continuing with existing letters; saved notices: 0 new",
-      "time": "2026-11-28T21:15:16"
+      "detail": "FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html); openFDA shortages and recalls: 1044 new; MHRA alerts: 105 new; EMA shortages: 29 new; India CDSCO alerts: 0 new; saved notices: 0 new",
+      "time": "2026-11-29T15:02:10"
+    },
+    {
+      "name": "map",
+      "status": "done",
+      "detail": "1073 structured records mapped (no LLM needed)",
+      "time": "2026-11-29T15:02:10"
     },
     {
       "name": "extract",
       "status": "done",
-      "detail": "0 new documents read",
-      "time": "2026-11-28T21:15:16"
+      "detail": "20 new documents read",
+      "time": "2026-11-29T15:44:18"
     },
     {
       "name": "link",
       "status": "done",
-      "detail": "20 documents linked to 80 UK products",
-      "time": "2026-11-28T21:15:17"
+      "detail": "516 documents linked to 464 UK products",
+      "time": "2026-11-29T15:44:19"
     },
     {
       "name": "assess",
-      "status": "running",
-      "detail": "rating risk for 2026-12",
-      "time": "2026-11-28T21:15:17"
+      "status": "done",
+      "detail": "249 products for 2026-12: 0 high, 183 pending (next run)",
+      "time": "2026-11-29T16:46:12"
+    },
+    {
+      "name": "prices",
+      "status": "done",
+      "detail": "price_impact.csv updated",
+      "time": "2026-11-29T16:47:05"
     },
     {
       "name": "history",
-      "status": "waiting",
-      "detail": "",
-      "time": null
+      "status": "done",
+      "detail": "snapshot of 249 products saved",
+      "time": "2026-11-29T16:47:05"
     }
   ]
 }

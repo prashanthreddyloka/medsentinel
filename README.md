@@ -155,8 +155,8 @@ sections with an omission marker between them. The evidence check uses the same 
   price) x monthly units dispensed in England, from the NHSBSA English Prescribing Dataset.
 - **Suggested actions** are prompts for a pharmacist ("check stock and line up alternatives"),
   not instructions to stockpile.
-- **Budgets for slow servers.** The daily run reads at most 60 new documents with the LLM
-  (`--max-extract`) and makes at most 90 new risk ratings (`--max-calls`), strongest evidence first.
+- **Budgets for slow servers.** The daily run reads at most 20 new documents with the LLM
+  (`--max-extract`) and makes at most 40 new risk ratings (`--max-calls`), strongest evidence first.
   The rest are marked "pending" and done on later days.
 - **Not covered:** China NMPA (Chinese only, no download), Health Canada (login needed),
   trade and shipping data, and which factory supplies which UK product (not published).

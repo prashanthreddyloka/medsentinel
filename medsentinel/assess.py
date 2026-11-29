@@ -150,10 +150,25 @@ def priority(rows: list[dict], extractions: dict[str, dict]) -> tuple:
     return (-signals, -high, -newest)
 
 
+def strongest(rows: list[dict], extractions: dict[str, dict], n: int | None) -> list[dict]:
+    """The n strongest evidence items (supply-risk signal, high severity, newest), in date order."""
+    if n is None or len(rows) <= n:
+        return rows
+
+    def strength(r):
+        ex = extractions.get(r["doc_id"], {})
+        return (bool(ex.get("supply_risk_signal")), ex.get("severity") == "high", r["date"])
+
+    return sorted(sorted(rows, key=strength, reverse=True)[:n], key=lambda r: r["date"])
+
+
 def run_assessment(run: Path, llm: LLM, months: list[str], lookback: int, out_path: Path | None = None,
-                   max_calls: int | None = None) -> Path:
+                   max_calls: int | None = None, max_per_month: int | None = None,
+                   max_evidence: int | None = None) -> Path:
     """max_calls caps new model calls per run (a slow server's daily budget). Products past the
-    cap are written as risk "pending" and rated on a later run, strongest evidence first."""
+    cap are written as risk "pending" and rated on a later run, strongest evidence first.
+    max_per_month rates only each month's top products by evidence strength (the rest are
+    "pending", i.e. no alert); max_evidence shows the model only each product's strongest items."""
     links, extractions = load_links(run), load_extractions(run)
     cache_dir().mkdir(parents=True, exist_ok=True)
     watch_dir().mkdir(parents=True, exist_ok=True)
@@ -169,8 +184,18 @@ def run_assessment(run: Path, llm: LLM, months: list[str], lookback: int, out_pa
     with cache_file.open("a", encoding="utf-8") as cf:
         for month in months:
             ev = evidence_by_product(links, month, lookback)
-            for product, rows in sorted(ev.items(), key=lambda kv: (priority(kv[1], extractions), kv[0])):
+            ranked = sorted(ev.items(), key=lambda kv: (priority(kv[1], extractions), kv[0]))
+            for rank, (product, full) in enumerate(ranked):
+                rows = strongest(full, extractions, max_evidence)
                 key = cache_key(llm, product, rows)
+                if max_per_month is not None and rank >= max_per_month:
+                    out_rows.append({
+                        "month": month, "product": product, "risk": "pending",
+                        "reasons": f"Not rated: outside this month's top {max_per_month} products by evidence strength.",
+                        "cited_doc_ids": "", "citations_valid": False, "n_evidence": len(full),
+                        "evidence_doc_ids": ";".join(r["doc_id"] for r in full), "newest_evidence": full[-1]["date"],
+                    })
+                    continue
                 if key not in cache and max_calls is not None and calls >= max_calls:
                     out_rows.append({
                         "month": month, "product": product, "risk": "pending",

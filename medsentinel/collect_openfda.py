@@ -111,11 +111,19 @@ def recall_documents(records: list[dict], since: str) -> list[Document]:
 
 def collect(since: str = "2025-01-01") -> list[Document]:
     s = session()
-    shortages = shortage_documents(fetch_all(s, SHORTAGES), since)
-    print(f"  openFDA shortages: {len(shortages)} documents since {since}")
+    shortages, recalls = [], []
+    try:
+        shortages = shortage_documents(fetch_all(s, SHORTAGES), since)
+        print(f"  openFDA shortages: {len(shortages)} documents since {since}")
+    except Exception as e:  # one feed failing must not lose the other
+        print(f"  openFDA shortages failed ({type(e).__name__}: {str(e)[:200]})")
+    # A space, not '+': requests encodes '+' as %2B, which openFDA rejects with HTTP 500.
     start, end = since.replace("-", ""), datetime.now().strftime("%Y%m%d")
-    recalls = recall_documents(fetch_all(s, RECALLS, f"report_date:[{start}+TO+{end}]"), since)
-    print(f"  openFDA recalls: {len(recalls)} documents since {since}")
+    try:
+        recalls = recall_documents(fetch_all(s, RECALLS, f"report_date:[{start} TO {end}]"), since)
+        print(f"  openFDA recalls: {len(recalls)} documents since {since}")
+    except Exception as e:
+        print(f"  openFDA recalls failed ({type(e).__name__}: {str(e)[:200]})")
     return shortages + recalls
 
 

@@ -146,6 +146,8 @@ def main(argv=None):
     p.add_argument("--prompt", default="few_shot")
     p.add_argument("--collect", action="store_true", help="look for new documents first")
     p.add_argument("--lookback", type=int, default=6)
+    p.add_argument("--max-evidence", type=int, default=12,
+                   help="show the model at most N evidence items per product (strongest first)")
     p.add_argument("--since", default="2025-01-01", help="oldest documents to collect")
     p.add_argument("--max-extract", type=int, default=None,
                    help="most new documents the LLM reads this run (the rest wait for the next run)")
@@ -200,7 +202,7 @@ def main(argv=None):
         current = "assess"
         status.step(current, "running", f"rating risk for {month}")
         out = assess.run_assessment(run, llm, [month], args.lookback, out_path=live_path(llm),
-                                    max_calls=args.max_calls)
+                                    max_calls=args.max_calls, max_evidence=args.max_evidence)
         with out.open(encoding="utf-8") as f:
             rated = list(csv.DictReader(f))
         high = sum(r["risk"] == "high" for r in rated)

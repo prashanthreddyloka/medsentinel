@@ -80,11 +80,13 @@ def documents_from_pdf(path: Path, since: str) -> list[Document]:
 def download_recent(folder: Path, limit: int = 12) -> list[Path]:
     from bs4 import BeautifulSoup
 
-    s = session()
+    import requests
+    s = requests.Session()  # no retries: CDSCO is often unreachable, so fail fast
+    s.headers["User-Agent"] = config.USER_AGENT
     saved = []
     for page in LIST_PAGES:
         try:
-            html = s.get(page, timeout=60).text
+            html = s.get(page, timeout=20).text
         except Exception as e:
             print(f"  CDSCO list page failed ({type(e).__name__}); use --manual-only with saved PDFs")
             continue

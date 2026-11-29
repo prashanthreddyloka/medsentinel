@@ -67,8 +67,17 @@ def mtime(path: Path) -> float:
     return path.stat().st_mtime if path.exists() else 0.0
 
 
+def file_key(path: Path) -> str:
+    """Cache key for a data file: modification time plus size. (On Streamlit Cloud a git pull
+    can leave the timestamp unchanged, so the size makes sure updated data is reloaded.)"""
+    if not path.exists():
+        return "missing"
+    stat = path.stat()
+    return f"{stat.st_mtime}-{stat.st_size}"
+
+
 @st.cache_data(show_spinner=False)
-def load_jsonl(path: str, _mtime: float) -> list[dict]:
+def load_jsonl(path: str, _key: str) -> list[dict]:
     p = Path(path)
     if not p.exists():
         return []
@@ -77,7 +86,7 @@ def load_jsonl(path: str, _mtime: float) -> list[dict]:
 
 
 @st.cache_data(show_spinner=False)
-def load_csv(path: str, _mtime: float) -> pd.DataFrame:
+def load_csv(path: str, _key: str) -> pd.DataFrame:
     p = Path(path)
     if not p.exists() or p.stat().st_size == 0:
         return pd.DataFrame()
@@ -85,7 +94,7 @@ def load_csv(path: str, _mtime: float) -> pd.DataFrame:
 
 
 def documents() -> pd.DataFrame:
-    rows = load_jsonl(str(config.DOCUMENTS), mtime(config.DOCUMENTS))
+    rows = load_jsonl(str(config.DOCUMENTS), file_key(config.DOCUMENTS))
     df = pd.DataFrame([{k: d[k] for k in ("doc_id", "source", "title", "date", "url")} for d in rows])
     return df
 
@@ -97,7 +106,7 @@ def extraction_runs() -> list[Path]:
 
 
 def extractions(run: Path) -> dict[str, dict]:
-    return {r["doc_id"]: r.get("extraction") or {} for r in load_jsonl(str(run), mtime(run))}
+    return {r["doc_id"]: r.get("extraction") or {} for r in load_jsonl(str(run), file_key(run))}
 
 
 def watchlist_files() -> list[Path]:
@@ -129,7 +138,7 @@ st.title("MedSentinel")
 st.caption("An LLM early-warning system for generic medicine shortages in England. "
            "It reads public regulatory documents and flags NHS medicines at risk of supply problems.")
 
-latest_watch = load_csv(str(wl_files[0]), mtime(wl_files[0])) if wl_files else pd.DataFrame()
+latest_watch = load_csv(str(wl_files[0]), file_key(wl_files[0])) if wl_files else pd.DataFrame()
 latest_month = latest_watch["month"].max() if len(latest_watch) else ""
 current = latest_watch[latest_watch["month"] == latest_month] if len(latest_watch) else latest_watch
 c1, c2, c3, c4, c5 = st.columns(5)
@@ -221,7 +230,7 @@ with tab_watch:
     else:
         a, b, c = st.columns([3, 1, 2])
         chosen = a.selectbox("Watchlist", wl_files, format_func=label_for)
-        wl = load_csv(str(chosen), mtime(chosen))
+        wl = load_csv(str(chosen), file_key(chosen))
         months = sorted(wl["month"].unique(), reverse=True) if len(wl) else []
         month = b.selectbox("Forecast month", months)
         risks = c.multiselect("Risk", ["high", "medium", "low"], default=["high", "medium"])
@@ -231,7 +240,7 @@ with tab_watch:
         st.caption(f"Forecast for {month} to {add_months(month, 2)}, using only documents dated before "
                    f"1 {pd.Timestamp(month + '-01'):%B %Y}. {len(view)} products shown.")
         price_file = config.PROCESSED / "price_impact.csv"
-        price = load_csv(str(price_file), mtime(price_file))
+        price = load_csv(str(price_file), file_key(price_file))
         if len(price):
             view = view.merge(price, on="product", how="left")
         for col in ("months_on_concession_24m", "last_concession_month", "est_extra_cost_per_month_gbp"):
@@ -275,7 +284,7 @@ with tab_watch:
                         st.caption(f"“{e['evidence_quote'][:300]}”")
 
         hist_path = OUT / "watchlists" / "live_history.csv"
-        hist = load_csv(str(hist_path), mtime(hist_path))
+        hist = load_csv(str(hist_path), file_key(hist_path))
         if len(hist):
             st.subheader("Day by day")
             counts = (hist.assign(n=1).pivot_table(index="run_date", columns="risk", values="n", aggfunc="sum")
@@ -495,7 +504,7 @@ with tab_results:
     else:
         bt = sorted((OUT / "backtest").glob("*__summary.csv"), key=lambda p: ("oracle" in p.name, -mtime(p)))
         if bt:
-            s = load_csv(str(bt[0]), mtime(bt[0])).set_index("method")
+            s = load_csv(str(bt[0]), file_key(bt[0])).set_index("method")
             hi = s.loc["llm_high"] if "llm_high" in s.index else None
             st.subheader("In short")
             msg = []

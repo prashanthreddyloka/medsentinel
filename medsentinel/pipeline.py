@@ -59,6 +59,10 @@ def main(argv=None):
     p.add_argument("--no-oracle", action="store_true")
     p.add_argument("--lookback", type=int, default=6)
     p.add_argument("--horizon", type=int, default=3)
+    p.add_argument("--max-per-month", type=int, default=None,
+                   help="risk-rate only each month's top N products by evidence strength")
+    p.add_argument("--max-evidence", type=int, default=12,
+                   help="show the model at most N evidence items per product (strongest first)")
     args = p.parse_args(argv)
     config.ensure_dirs()
     llm = LLM(args.provider, args.model)
@@ -83,7 +87,8 @@ def main(argv=None):
         link.main(["--run", str(run)])
         print(f"\n== 4. assess: {run.name} ==")
         months = assess.default_months(run, args.horizon)
-        watch = assess.run_assessment(run, llm, months, args.lookback)
+        watch = assess.run_assessment(run, llm, months, args.lookback, max_per_month=args.max_per_month,
+                                      max_evidence=args.max_evidence)
         print(f"\n== 5. backtest: {run.name} ==")
         backtest.main(["--run", str(run), "--watchlist", str(watch),
                        "--lookback", str(args.lookback), "--horizon", str(args.horizon)])

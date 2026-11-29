@@ -64,7 +64,10 @@ class LLM:
             # num_ctx: Ollama's default context window is far smaller than a 12,000-character
             # letter plus instructions, and it cuts the prompt silently. 8192 tokens fits both.
             "options": {"temperature": 0, "num_predict": self.max_tokens,
-                        "num_ctx": int(os.environ.get("MEDSENTINEL_NUM_CTX", "8192"))},
+                        "num_ctx": int(os.environ.get("MEDSENTINEL_NUM_CTX", "8192")),
+                        # Optional CPU thread cap (the small GitHub runner needs a core left free).
+                        **({"num_thread": int(os.environ["MEDSENTINEL_NUM_THREAD"])}
+                           if os.environ.get("MEDSENTINEL_NUM_THREAD") else {})},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         })
         resp.raise_for_status()

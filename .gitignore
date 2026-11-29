@@ -6,3 +6,4 @@ __pycache__/
 ollama.log
 .streamlit/secrets.toml
 .probe
+_to_delete/

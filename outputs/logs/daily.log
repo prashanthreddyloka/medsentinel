@@ -1,12 +1,12 @@
   FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html)
   openFDA shortages: 184 documents since 2025-01-01
   openFDA recalls: 860 documents since 2025-01-01
-  openFDA shortages and recalls: 1044 new
+  openFDA shortages and recalls: 0 new
   MHRA alerts: 105 since 2025-01-01
-  MHRA alerts: 105 new
+  MHRA alerts: 0 new
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}
   EMA shortages: 29 since 2025-01-01 (of 86 rows)
-  EMA shortages: 29 new
+  EMA shortages: 0 new
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO NSQ: 0 failed batches since 2025-01-01
@@ -15,28 +15,28 @@ cdsco_nsq: 0 documents
 eu_gmp_noncompliance: 11 documents
 uk_supply_notice: 22 documents
   saved notices: 0 new
-local-qwen2.5_7b / few_shot: 20 to do, 1199 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
-  [1/20] mhra-23eca2974e 231.894s ok
-  [2/20] mhra-c57d08558a 163.465s ok
-  [3/20] mhra-d11f67d056 90.591s ok
-  [4/20] mhra-49419fecc0 109.394s ok
-  [5/20] mhra-3d25074f26 109.219s ok
-  [6/20] mhra-a1da05cb6d 115.973s issues: ["problem_type='' not allowed", "severity='' not allowed"]
-  [7/20] mhra-b67a6a0106 173.222s ok
-  [8/20] mhra-d422e921ac 138.138s ok
-  [9/20] mhra-826de2e531 95.94s issues: ["problem_type='' not allowed"]
-  [10/20] mhra-922dbeb0a6 120.487s ok
-  [11/20] mhra-d223a52f66 130.229s ok
-  [12/20] mhra-b9461d4b7e 104.305s ok
-  [13/20] mhra-cad35911f1 86.549s ok
-  [14/20] mhra-bebd497f3f 103.41s ok
-  [15/20] mhra-f0af73f02f 178.265s ok
-  [16/20] mhra-e0eb961e62 146.584s ok
-  [17/20] mhra-d0376a28c9 118.351s issues: ["problem_type='' not allowed"]
-  [18/20] mhra-8df0830678 83.042s ok
-  [19/20] mhra-a127d94ad8 133.797s ok
-  [20/20] mhra-8c67f38ad8 95.026s ok
-1219 documents, 1147 with ingredients, 516 linked to 464 UK products (1792 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
+local-qwen2.5_7b / few_shot: 20 to do, 1219 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
+  [1/20] mhra-e1f899d7c5 410.506s ok
+  [2/20] mhra-16272066a5 268.544s ok
+  [3/20] mhra-54c7bae2af 163.369s ok
+  [4/20] mhra-1e1c5c5f92 275.687s ok
+  [5/20] mhra-67002dd5cb 181.008s ok
+  [6/20] mhra-9139c7a48a 218.381s ok
+  [7/20] mhra-7f51ea2fd7 206.222s issues: ["problem_type='' not allowed"]
+  [8/20] mhra-752d76c0c9 157.375s issues: ["problem_type='' not allowed", "severity='' not allowed"]
+  [9/20] mhra-a1414f92fa 164.957s issues: ["problem_type='' not allowed"]
+  [10/20] mhra-9f3fb0bedf 138.711s ok
+  [11/20] mhra-cd2a17bcd0 128.191s ok
+  [12/20] mhra-b23d54d8a2 229.503s ok
+  [13/20] mhra-4f356dd26b 154.019s ok
+  [14/20] mhra-4ea3ceeb26 189.107s ok
+  [15/20] mhra-ce4284e756 206.338s ok
+  [16/20] mhra-f60999cfec 164.866s ok
+  [17/20] mhra-d71ef4f63d 229.504s ok
+  [18/20] mhra-e7e35981c1 132.228s ok
+  [19/20] mhra-41264fb76b 166.32s ok
+  [20/20] mhra-d3ecbc22ac 309.034s ok
+1239 documents, 1167 with ingredients, 529 linked to 471 UK products (1863 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
   2026-12: 249 products assessed (40 model calls so far)
 249 assessments, 40 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
   EPD months used: 2026-09, 2026-08, 2026-07, 2026-06

@@ -1,11 +1,11 @@
   FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html)
   openFDA shortages: 184 documents since 2025-01-01
-  openFDA recalls: 860 documents since 2025-01-01
-  openFDA shortages and recalls: 0 new
+  openFDA recalls: 865 documents since 2025-01-01
+  openFDA shortages and recalls: 9 new
   MHRA alerts: 105 since 2025-01-01
   MHRA alerts: 0 new
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}
-  EMA shortages: 29 since 2025-01-01 (of 86 rows)
+  EMA shortages: 29 since 2025-01-01 (of 31 rows)
   EMA shortages: 0 new
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
@@ -15,31 +15,31 @@ cdsco_nsq: 0 documents
 eu_gmp_noncompliance: 11 documents
 uk_supply_notice: 22 documents
   saved notices: 0 new
-local-qwen2.5_7b / few_shot: 20 to do, 1219 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
-  [1/20] mhra-e1f899d7c5 410.506s ok
-  [2/20] mhra-16272066a5 268.544s ok
-  [3/20] mhra-54c7bae2af 163.369s ok
-  [4/20] mhra-1e1c5c5f92 275.687s ok
-  [5/20] mhra-67002dd5cb 181.008s ok
-  [6/20] mhra-9139c7a48a 218.381s ok
-  [7/20] mhra-7f51ea2fd7 206.222s issues: ["problem_type='' not allowed"]
-  [8/20] mhra-752d76c0c9 157.375s issues: ["problem_type='' not allowed", "severity='' not allowed"]
-  [9/20] mhra-a1414f92fa 164.957s issues: ["problem_type='' not allowed"]
-  [10/20] mhra-9f3fb0bedf 138.711s ok
-  [11/20] mhra-cd2a17bcd0 128.191s ok
-  [12/20] mhra-b23d54d8a2 229.503s ok
-  [13/20] mhra-4f356dd26b 154.019s ok
-  [14/20] mhra-4ea3ceeb26 189.107s ok
-  [15/20] mhra-ce4284e756 206.338s ok
-  [16/20] mhra-f60999cfec 164.866s ok
-  [17/20] mhra-d71ef4f63d 229.504s ok
-  [18/20] mhra-e7e35981c1 132.228s ok
-  [19/20] mhra-41264fb76b 166.32s ok
-  [20/20] mhra-d3ecbc22ac 309.034s ok
-1239 documents, 1167 with ingredients, 529 linked to 471 UK products (1863 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
-  2026-12: 249 products assessed (40 model calls so far)
-249 assessments, 40 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
+local-qwen2.5_7b / few_shot: 20 to do, 1248 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
+  [1/20] mhra-fea6b2f75c 353.417s ok
+  [2/20] mhra-626f946829 304.726s ok
+  [3/20] mhra-466f30af70 149.49s issues: ["problem_type='' not allowed", "severity='' not allowed"]
+  [4/20] mhra-185c42edef 324.74s ok
+  [5/20] mhra-411305eff7 282.995s ok
+  [6/20] mhra-4567a41181 116.934s issues: ["problem_type='labeling' not allowed"]
+  [7/20] mhra-f5c54ea6e5 135.469s ok
+  [8/20] mhra-f57d0d0110 144.622s ok
+  [9/20] mhra-98151fdf68 147.765s ok
+  [10/20] mhra-50e66ce180 112.094s issues: ["problem_type='' not allowed", "severity='' not allowed"]
+  [11/20] mhra-88c6f5a4c4 153.532s ok
+  [12/20] mhra-bda4857771 179.23s ok
+  [13/20] mhra-039dde05a1 268.494s ok
+  [14/20] mhra-0f8037b58b 259.605s ok
+  [15/20] mhra-98c07dcfce 112.87s issues: ["problem_type='' not allowed", "severity='' not allowed"]
+  [16/20] mhra-a8e35eeca7 378.051s ok
+  [17/20] mhra-551a8fca6e 133.771s ok
+  [18/20] mhra-ea953976a8 121.335s issues: ["problem_type='' not allowed"]
+  [19/20] mhra-cf2f20f650 155.628s ok
+  [20/20] mhra-a88a0ab498 172.368s ok
+1268 documents, 1196 with ingredients, 546 linked to 486 UK products (1942 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
+  2027-01: 233 products assessed (40 model calls so far)
+233 assessments, 40 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
   EPD months used: 2026-09, 2026-08, 2026-07, 2026-06
-Price signals for 258 products (207 with a cost estimate) -> /home/runner/work/medsentinel/medsentinel/data/processed/price_impact.csv
+Price signals for 266 products (213 with a cost estimate) -> /home/runner/work/medsentinel/medsentinel/data/processed/price_impact.csv
 
-Daily update finished: watchlist for 2026-12 -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
+Daily update finished: watchlist for 2027-01 -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv

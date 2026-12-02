@@ -1862,3 +1862,82 @@ mhra-d3ecbc22ac,2025-08-14,uk_mhra_alert,levetiracetam,Levetiracetam 1g tablets,
 mhra-d3ecbc22ac,2025-08-14,uk_mhra_alert,levetiracetam,Levetiracetam 250mg tablets,rule
 mhra-d3ecbc22ac,2025-08-14,uk_mhra_alert,levetiracetam,Levetiracetam 500mg tablets,rule
 mhra-d3ecbc22ac,2025-08-14,uk_mhra_alert,levetiracetam,Levetiracetam 750mg tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,naproxen sodium,Naproxen 250mg gastro-resistant tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,naproxen sodium,Naproxen 250mg tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,naproxen sodium,Naproxen 500mg gastro-resistant tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,naproxen sodium,Naproxen 500mg tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,sumatriptan succinate,Sumatriptan 100mg tablets,rule
+fdarc-4d622061cc,2026-11-25,fda_recall,sumatriptan succinate,Sumatriptan 50mg tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,naproxen sodium,Naproxen 250mg gastro-resistant tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,naproxen sodium,Naproxen 250mg tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,naproxen sodium,Naproxen 500mg gastro-resistant tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,naproxen sodium,Naproxen 500mg tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,sumatriptan succinate,Sumatriptan 100mg tablets,rule
+fdarc-761004b975,2026-11-25,fda_recall,sumatriptan succinate,Sumatriptan 50mg tablets,rule
+fdarc-c05ae4abe8,2026-11-25,fda_recall,amiodarone hydrochloride,Amiodarone 100mg tablets,rule
+fdarc-c05ae4abe8,2026-11-25,fda_recall,amiodarone hydrochloride,Amiodarone 200mg tablets,rule
+fdarc-cff9209be0,2026-11-25,fda_recall,water,Purified water,rule
+fdarc-cff9209be0,2026-11-25,fda_recall,water,Water for injections 10ml ampoules,rule
+fdarc-f06171ead9,2026-11-25,fda_recall,cyanocobalamin,Cyanocobalamin 50microgram tablets,rule
+mhra-fea6b2f75c,2025-08-21,uk_mhra_alert,fexofenadine hydrochloride,Fexofenadine 120mg tablets,rule
+mhra-fea6b2f75c,2025-08-21,uk_mhra_alert,fexofenadine hydrochloride,Fexofenadine 180mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,allopurinol,Allopurinol 100mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,allopurinol,Allopurinol 300mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,amlodipine besilate,Amlodipine 2.5mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 100mg capsules,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 300mg capsules,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 400mg capsules,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 50mg/ml oral solution sugar free,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 600mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,gabapentin,Gabapentin 800mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,hydroxychloroquine sulfate,Hydroxychloroquine 200mg tablets,rule
+mhra-626f946829,2025-08-26,uk_mhra_alert,levofloxacin Hemihydrate,Levofloxacin 500mg tablets,rule
+mhra-185c42edef,2025-10-01,uk_mhra_alert,levetiracetam,Levetiracetam 100mg/ml oral solution sugar free,rule
+mhra-185c42edef,2025-10-01,uk_mhra_alert,levetiracetam,Levetiracetam 1g tablets,rule
+mhra-185c42edef,2025-10-01,uk_mhra_alert,levetiracetam,Levetiracetam 250mg tablets,rule
+mhra-185c42edef,2025-10-01,uk_mhra_alert,levetiracetam,Levetiracetam 500mg tablets,rule
+mhra-185c42edef,2025-10-01,uk_mhra_alert,levetiracetam,Levetiracetam 750mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Enalapril 20mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Irbesartan 300mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Losartan 100mg / Hydrochlorothiazide 25mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Losartan 50mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Valsartan 160mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,hydrochlorothiazide,Valsartan 160mg / Hydrochlorothiazide 25mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 100mg / Hydrochlorothiazide 25mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 100mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 25mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 50mg / Hydrochlorothiazide 12.5mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,losartan potassium,Losartan 50mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 1mg/ml oral solution sugar free,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 2mg orodispersible tablets sugar free,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 2mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 4mg tablets,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 500microgram orodispersible tablets sugar free,rule
+mhra-411305eff7,2025-10-23,uk_mhra_alert,risperidone,Risperidone 500microgram tablets,rule
+mhra-4567a41181,2025-10-23,uk_mhra_alert,ipratropium bromide,Ipratropium bromide 500micrograms/2ml nebuliser liquid unit dose vials,rule
+mhra-f5c54ea6e5,2025-10-28,uk_mhra_alert,sodium chloride,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,rule
+mhra-f57d0d0110,2025-11-10,uk_mhra_alert,riluzole,Riluzole 50mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 10mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 20mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 30mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 40mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 60mg tablets,rule
+mhra-98151fdf68,2025-11-11,uk_mhra_alert,atorvastatin calcium trihydrate,Atorvastatin 80mg tablets,rule
+mhra-bda4857771,2025-11-27,uk_mhra_alert,baclofen,Baclofen 10mg tablets,rule
+mhra-bda4857771,2025-11-27,uk_mhra_alert,baclofen,Baclofen 5mg/5ml oral solution sugar free,rule
+mhra-039dde05a1,2025-12-10,uk_mhra_alert,amitriptyline hydrochloride,Amitriptyline 10mg tablets,rule
+mhra-039dde05a1,2025-12-10,uk_mhra_alert,amitriptyline hydrochloride,Amitriptyline 25mg/5ml oral solution sugar free,rule
+mhra-039dde05a1,2025-12-10,uk_mhra_alert,amitriptyline hydrochloride,Amitriptyline 50mg tablets,rule
+mhra-039dde05a1,2025-12-10,uk_mhra_alert,amitriptyline hydrochloride,Amitriptyline 50mg/5ml oral solution sugar free,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 10mg tablets,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 1mg gastro-resistant tablets,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 2.5mg tablets,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 20mg tablets,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 20mg/application foam enema,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 5mg soluble tablets,rule
+mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 5mg tablets,rule
+mhra-ea953976a8,2026-01-27,uk_mhra_alert,chloramphenicol,Chloramphenicol 0.5% eye drops,rule
+mhra-ea953976a8,2026-01-27,uk_mhra_alert,chloramphenicol,Chloramphenicol 1% eye ointment,rule

@@ -1941,3 +1941,66 @@ mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisol
 mhra-98c07dcfce,2025-12-15,uk_mhra_alert,prednisolone sodium phosphate,Prednisolone 5mg tablets,rule
 mhra-ea953976a8,2026-01-27,uk_mhra_alert,chloramphenicol,Chloramphenicol 0.5% eye drops,rule
 mhra-ea953976a8,2026-01-27,uk_mhra_alert,chloramphenicol,Chloramphenicol 1% eye ointment,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 100mg tablets,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 150mg tablets,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 200mg tablets,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 20mg/ml oral suspension sugar free,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 25mg tablets,rule
+emash-08c4b94986,2025-11-03,ema_shortage,quetiapine,Quetiapine 300mg tablets,rule
+mhra-a71b90d266,2026-02-03,uk_mhra_alert,baclofen,Baclofen 10mg tablets,rule
+mhra-a71b90d266,2026-02-03,uk_mhra_alert,baclofen,Baclofen 5mg/5ml oral solution sugar free,rule
+mhra-34598149e6,2026-02-04,uk_mhra_alert,ibuprofen,Ibuprofen 100mg/5ml oral suspension sugar free,rule
+mhra-34598149e6,2026-02-04,uk_mhra_alert,ibuprofen,Ibuprofen 400mg tablets,rule
+mhra-34598149e6,2026-02-04,uk_mhra_alert,ibuprofen,Ibuprofen 600mg tablets,rule
+mhra-6deacb43f5,2026-02-17,uk_mhra_alert,sodium chloride,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,rule
+mhra-544db8f1a9,2026-02-23,uk_mhra_alert,melatonin,Melatonin 1mg/ml oral solution sugar free,rule
+mhra-544db8f1a9,2026-02-23,uk_mhra_alert,melatonin,Melatonin 2mg modified-release tablets,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,amlodipine,Amlodipine 2.5mg tablets,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 1.25mg capsules,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 1.25mg tablets,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 10mg capsules,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 10mg tablets,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 2.5mg capsules,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 2.5mg tablets,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 2.5mg/5ml oral solution sugar free,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 5mg capsules,rule
+mhra-52c9b21b23,2026-03-06,uk_mhra_alert,ramipril,Ramipril 5mg tablets,rule
+mhra-294ed4d6e6,2026-03-26,uk_mhra_alert,solifenacin succinate,Solifenacin 10mg tablets,rule
+mhra-294ed4d6e6,2026-03-26,uk_mhra_alert,solifenacin succinate,Solifenacin 5mg tablets,rule
+mhra-294ed4d6e6,2026-03-26,uk_mhra_alert,solifenacin succinate,Solifenacin 5mg/5ml oral solution sugar free,rule
+mhra-294ed4d6e6,2026-03-26,uk_mhra_alert,tamsulosin hydrochloride,Tamsulosin 400microgram / Dutasteride 500microgram capsules,rule
+mhra-294ed4d6e6,2026-03-26,uk_mhra_alert,tamsulosin hydrochloride,Tamsulosin 400microgram modified-release capsules,rule
+mhra-441567f02d,2026-03-26,uk_mhra_alert,apixaban,Apixaban 2.5mg tablets,rule
+mhra-441567f02d,2026-03-26,uk_mhra_alert,apixaban,Apixaban 5mg tablets,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 1.25mg capsules,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 1.25mg tablets,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 10mg capsules,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 10mg tablets,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 2.5mg capsules,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 2.5mg tablets,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 2.5mg/5ml oral solution sugar free,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 5mg capsules,rule
+mhra-8b49bdfe6d,2026-04-20,uk_mhra_alert,ramipril,Ramipril 5mg tablets,rule
+mhra-139483083e,2026-04-22,uk_mhra_alert,methenamine hippurate,Methenamine hippurate 1g tablets,rule
+mhra-046bd1a736,2026-04-23,uk_mhra_alert,naproxen,Naproxen 250mg gastro-resistant tablets,rule
+mhra-046bd1a736,2026-04-23,uk_mhra_alert,naproxen,Naproxen 250mg tablets,rule
+mhra-046bd1a736,2026-04-23,uk_mhra_alert,naproxen,Naproxen 500mg gastro-resistant tablets,rule
+mhra-046bd1a736,2026-04-23,uk_mhra_alert,naproxen,Naproxen 500mg tablets,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,citalopram,Citalopram 10mg tablets,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,citalopram,Citalopram 20mg tablets,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,citalopram,Citalopram 40mg tablets,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,citalopram,Citalopram 40mg/ml oral drops sugar free,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,sertraline,Sertraline 100mg tablets,rule
+mhra-5b0c9b1d2d,2026-04-28,uk_mhra_alert,sertraline,Sertraline 50mg tablets,rule
+mhra-f2ab9372c5,2026-05-11,uk_mhra_alert,loperamide hydrochloride,Loperamide 2mg capsules,rule
+mhra-d7b20aba7b,2026-05-14,uk_mhra_alert,glucose monohydrate,Glucose powder for oral use BP 1980,rule
+mhra-d7b20aba7b,2026-05-14,uk_mhra_alert,sodium chloride,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 1.25mg capsules,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 1.25mg tablets,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 10mg capsules,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 10mg tablets,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 2.5mg capsules,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 2.5mg tablets,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 2.5mg/5ml oral solution sugar free,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 5mg capsules,rule
+mhra-ff28b0d374,2026-05-28,uk_mhra_alert,ramipril,Ramipril 5mg tablets,rule

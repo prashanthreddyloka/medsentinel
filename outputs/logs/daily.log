@@ -15,16 +15,10 @@ cdsco_nsq: 0 documents
 eu_gmp_noncompliance: 11 documents
 uk_supply_notice: 22 documents
   saved notices: 0 new
-local-qwen2.5_7b / few_shot: 6 to do, 1316 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
-  [1/6] mhra-9abcf64784 317.802s ok
-  [2/6] mhra-9c30cbb246 98.041s ok
-  [3/6] mhra-124e12712d 117.143s issues: ["problem_type='' not allowed"]
-  [4/6] mhra-66941bbc46 130.275s ok
-  [5/6] mhra-4f715b28d7 86.849s ok
-  [6/6] mhra-7965b22ce2 135.471s ok
+local-qwen2.5_7b / few_shot: 0 to do, 1322 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
 1322 documents, 1250 with ingredients, 573 linked to 531 UK products (2069 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
-  2027-01: 259 products assessed (40 model calls so far)
-259 assessments, 40 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
+  2027-01: 259 products assessed (23 model calls so far)
+259 assessments, 23 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
   EPD months used: 2026-09, 2026-08, 2026-07, 2026-06
 Price signals for 292 products (238 with a cost estimate) -> /home/runner/work/medsentinel/medsentinel/data/processed/price_impact.csv
 

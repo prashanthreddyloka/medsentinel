@@ -1,7 +1,7 @@
 {
   "state": "done",
-  "started": "2026-12-05T15:47:10",
-  "finished": "2026-12-05T16:28:53",
+  "started": "2026-12-06T15:48:10",
+  "finished": "2026-12-06T16:18:11",
   "meta": {
     "provider": "local",
     "model": "qwen2.5:7b",
@@ -14,43 +14,43 @@
       "name": "collect",
       "status": "done",
       "detail": "FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html); openFDA shortages and recalls: 0 new; MHRA alerts: 0 new; EMA shortages: 0 new; India CDSCO alerts: 0 new; saved notices: 0 new",
-      "time": "2026-12-05T15:48:11"
+      "time": "2026-12-06T15:49:12"
     },
     {
       "name": "map",
       "status": "done",
       "detail": "0 structured records mapped (no LLM needed)",
-      "time": "2026-12-05T15:48:11"
+      "time": "2026-12-06T15:49:12"
     },
     {
       "name": "extract",
       "status": "done",
-      "detail": "6 new documents read",
-      "time": "2026-12-05T16:02:56"
+      "detail": "0 new documents read",
+      "time": "2026-12-06T15:49:12"
     },
     {
       "name": "link",
       "status": "done",
       "detail": "573 documents linked to 531 UK products",
-      "time": "2026-12-05T16:02:57"
+      "time": "2026-12-06T15:49:12"
     },
     {
       "name": "assess",
       "status": "done",
-      "detail": "259 products for 2027-01: 3 high, 23 pending (next run)",
-      "time": "2026-12-05T16:27:46"
+      "detail": "259 products for 2027-01: 3 high",
+      "time": "2026-12-06T16:17:13"
     },
     {
       "name": "prices",
       "status": "done",
       "detail": "price_impact.csv updated",
-      "time": "2026-12-05T16:28:53"
+      "time": "2026-12-06T16:18:11"
     },
     {
       "name": "history",
       "status": "done",
       "detail": "snapshot of 259 products saved",
-      "time": "2026-12-05T16:28:53"
+      "time": "2026-12-06T16:18:11"
     }
   ]
 }

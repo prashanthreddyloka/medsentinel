@@ -235,26 +235,26 @@ month,product,risk,reasons,cited_doc_ids,citations_valid,n_evidence,evidence_doc
 2027-01,Olanzapine 2.5mg tablets,low,The recall was for a low severity issue and does not indicate a supply risk signal.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
 2027-01,Olanzapine 20mg orodispersible tablets sugar free,low,The recall was for a low severity issue and does not indicate a stop in production or supply issues.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
 2027-01,Olanzapine 20mg tablets,low,The recall was for a low severity issue and does not indicate a stop in production or supply issues.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
-2027-01,Olanzapine 5mg orodispersible tablets sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-6440ca935b,2026-09-30
-2027-01,Olanzapine 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-6440ca935b,2026-09-30
-2027-01,Olanzapine 7.5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-6440ca935b,2026-09-30
-2027-01,Clobazam 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-4c953078f5,2026-09-17
-2027-01,Clobazam 10mg/5ml oral suspension sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-4c953078f5,2026-09-17
-2027-01,Pyridoxine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-9f5df56200,2026-09-09
-2027-01,Topiramate 100mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
-2027-01,Topiramate 25mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
-2027-01,Topiramate 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
-2027-01,Topiramate 50mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
-2027-01,Dabigatran etexilate 110mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,5,fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,2026-08-05
-2027-01,Dabigatran etexilate 150mg capsules,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,5,fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,2026-08-05
-2027-01,Methylphenidate 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
-2027-01,Methylphenidate 20mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
-2027-01,Methylphenidate 54mg modified-release tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
-2027-01,Methylphenidate 5mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
-2027-01,Phenoxymethylpenicillin 125mg/5ml oral solution,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-fd6db40578,2026-07-09
-2027-01,Phenoxymethylpenicillin 125mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-fd6db40578,2026-07-09
-2027-01,Phenoxymethylpenicillin 250mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-fd6db40578,2026-07-09
-2027-01,Phenoxymethylpenicillin 250mg/5ml oral solution,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-fd6db40578,2026-07-09
-2027-01,Phenoxymethylpenicillin 250mg/5ml oral solution sugar free,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,mhra-fd6db40578,2026-07-09
-2027-01,Hydroxyzine 10mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-f4d7413ad4,2026-07-01
-2027-01,Hydroxyzine 25mg tablets,pending,Not rated yet: today's model budget was used on stronger evidence.,,False,1,fdarc-f4d7413ad4,2026-07-01
+2027-01,Olanzapine 5mg orodispersible tablets sugar free,low,The recall was for a low severity issue and did not result in a supply risk signal.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
+2027-01,Olanzapine 5mg tablets,low,The recall was for a low severity issue and did not result in a supply risk signal.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
+2027-01,Olanzapine 7.5mg tablets,low,The recall was for a low severity issue and did not result in a supply risk signal.,fdarc-6440ca935b,True,1,fdarc-6440ca935b,2026-09-30
+2027-01,Clobazam 10mg tablets,low,The only available evidence is a low severity alert with no supply risk signal.,mhra-4c953078f5,True,1,mhra-4c953078f5,2026-09-17
+2027-01,Clobazam 10mg/5ml oral suspension sugar free,low,"The only available document indicates a low severity issue with clobazam, and there are no production or supply stoppages reported.",mhra-4c953078f5,True,1,mhra-4c953078f5,2026-09-17
+2027-01,Pyridoxine 10mg tablets,low,The recall was due to foreign objects and had a low severity. No supply risk signal was raised.,fdarc-9f5df56200,True,1,fdarc-9f5df56200,2026-09-09
+2027-01,Topiramate 100mg tablets,low,"Two recalls due to failed dissolution specifications, but no stop in production or supply issues in the UK.",fdarc-e88242292b;fdarc-08bb7be48f,True,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
+2027-01,Topiramate 25mg capsules,low,"Two recalls due to failed dissolution specifications, but no stop in production or supply issues in the UK.",fdarc-e88242292b;fdarc-08bb7be48f,True,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
+2027-01,Topiramate 25mg tablets,low,"Two recalls due to failed dissolution specifications, but severity is low and manufacturing has not been stopped.",fdarc-e88242292b;fdarc-08bb7be48f,True,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
+2027-01,Topiramate 50mg tablets,low,"Two recalls due to failed dissolution specifications, but no stop in production or supply issues in the UK.",fdarc-e88242292b;fdarc-08bb7be48f,True,2,fdarc-e88242292b;fdarc-08bb7be48f,2026-09-09
+2027-01,Dabigatran etexilate 110mg capsules,low,"Multiple recalls due to quality issues, but severity is low and no supply risk signal.",fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,True,5,fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,2026-08-05
+2027-01,Dabigatran etexilate 150mg capsules,low,The recalls are due to low severity quality issues and do not indicate a stop in production or supply issues.,fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,True,5,fdarc-1716eedda3;fdarc-d6cbf6d48d;fdarc-32be57b949;fdarc-3ae44bb090;fdarc-87712c4ca5,2026-08-05
+2027-01,Methylphenidate 10mg tablets,low,There are no stoppages or serious quality failures. The alerts are related to testing or quality control issues that do not indicate a supply risk.,mhra-9abcf64784;mhra-95d1a5b474,True,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
+2027-01,Methylphenidate 20mg tablets,medium,"There are quality issues reported for the ingredient methylphenidate hydrochloride, which could impact supply, though the severity is medium and the batches are still being distributed.",mhra-9abcf64784;mhra-95d1a5b474,True,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
+2027-01,Methylphenidate 54mg modified-release tablets,medium,"There are quality issues reported for the ingredient methylphenidate hydrochloride, though no production stoppage or blockage has occurred.",mhra-9abcf64784;mhra-95d1a5b474,True,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
+2027-01,Methylphenidate 5mg tablets,medium,"There are quality issues reported for the ingredient methylphenidate hydrochloride from two manufacturers, though the severity is not high and there is no direct supply risk signal.",mhra-9abcf64784;mhra-95d1a5b474,True,2,mhra-9abcf64784;mhra-95d1a5b474,2026-07-23
+2027-01,Phenoxymethylpenicillin 125mg/5ml oral solution,low,"The evidence indicates a low severity issue with an unknown company, and no direct supply risk signal.",mhra-fd6db40578,True,1,mhra-fd6db40578,2026-07-09
+2027-01,Phenoxymethylpenicillin 125mg/5ml oral solution sugar free,low,The only available evidence is a low severity alert with no supply risk signal.,mhra-fd6db40578,True,1,mhra-fd6db40578,2026-07-09
+2027-01,Phenoxymethylpenicillin 250mg tablets,low,"The only available evidence is a low severity alert with no supply risk signal, and it is from July 2026, which is older evidence.",mhra-fd6db40578,True,1,mhra-fd6db40578,2026-07-09
+2027-01,Phenoxymethylpenicillin 250mg/5ml oral solution,low,"The evidence indicates a low severity issue with an unknown company, and no direct supply risk signal.",mhra-fd6db40578,True,1,mhra-fd6db40578,2026-07-09
+2027-01,Phenoxymethylpenicillin 250mg/5ml oral solution sugar free,low,"The only available document indicates a low severity issue with the ingredient, and there are no recent or strong signals of supply risk.",mhra-fd6db40578,True,1,mhra-fd6db40578,2026-07-09
+2027-01,Hydroxyzine 10mg tablets,low,The recall was for a low severity contamination issue and does not indicate ongoing supply problems.,fdarc-f4d7413ad4,True,1,fdarc-f4d7413ad4,2026-07-01
+2027-01,Hydroxyzine 25mg tablets,low,The recall was for a low severity contamination issue and does not indicate ongoing supply problems.,fdarc-f4d7413ad4,True,1,fdarc-f4d7413ad4,2026-07-01

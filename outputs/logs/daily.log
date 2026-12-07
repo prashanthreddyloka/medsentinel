@@ -2,11 +2,11 @@
   openFDA shortages: 184 documents since 2025-01-01
   openFDA recalls: 865 documents since 2025-01-01
   openFDA shortages and recalls: 0 new
-  MHRA alerts: 105 since 2025-01-01
-  MHRA alerts: 0 new
+  MHRA alerts: 106 since 2025-01-01
+  MHRA alerts: 1 new
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}
-  EMA shortages: 29 since 2025-01-01 (of 86 rows)
-  EMA shortages: 0 new
+  EMA shortages: 30 since 2025-01-01 (of 87 rows)
+  EMA shortages: 1 new
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO NSQ: 0 failed batches since 2025-01-01
@@ -15,11 +15,12 @@ cdsco_nsq: 0 documents
 eu_gmp_noncompliance: 11 documents
 uk_supply_notice: 22 documents
   saved notices: 0 new
-local-qwen2.5_7b / few_shot: 0 to do, 1322 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
-1322 documents, 1250 with ingredients, 573 linked to 531 UK products (2069 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
-  2027-01: 259 products assessed (23 model calls so far)
-259 assessments, 23 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
+local-qwen2.5_7b / few_shot: 1 to do, 1323 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
+  [1/1] mhra-7aa02084a9 380.892s ok
+1324 documents, 1252 with ingredients, 574 linked to 534 UK products (2072 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
+  2027-01: 262 products assessed (3 model calls so far)
+262 assessments, 3 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
   EPD months used: 2026-09, 2026-08, 2026-07, 2026-06
-Price signals for 292 products (238 with a cost estimate) -> /home/runner/work/medsentinel/medsentinel/data/processed/price_impact.csv
+Price signals for 295 products (241 with a cost estimate) -> /home/runner/work/medsentinel/medsentinel/data/processed/price_impact.csv
 
 Daily update finished: watchlist for 2027-01 -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv

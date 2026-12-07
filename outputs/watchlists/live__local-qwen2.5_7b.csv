@@ -215,6 +215,9 @@ month,product,risk,reasons,cited_doc_ids,citations_valid,n_evidence,evidence_doc
 2027-01,Fenofibrate micronised 67mg capsules,medium,"A recall due to CGMP deviations was issued for fenofibrate by Ajanta Pharma USA Inc, indicating a serious quality issue.",fdarc-5e314dfb5c,True,1,fdarc-5e314dfb5c,2026-07-01
 2027-01,Lacosamide 100mg tablets,medium,"A recall due to contamination was issued, indicating a serious quality issue at the manufacturer.",fdarc-27c7d0d81e,True,1,fdarc-27c7d0d81e,2026-07-01
 2027-01,Lacosamide 200mg tablets,medium,"A recall due to contamination was issued, indicating a serious quality issue at the manufacturer.",fdarc-27c7d0d81e,True,1,fdarc-27c7d0d81e,2026-07-01
+2027-01,Metronidazole 0.75% cream,low,No supply risk signals were indicated in the available evidence.,mhra-7aa02084a9,True,1,mhra-7aa02084a9,2026-12-07
+2027-01,Metronidazole 200mg tablets,low,No supply risk signals were indicated in the available documents.,mhra-7aa02084a9,True,1,mhra-7aa02084a9,2026-12-07
+2027-01,Metronidazole 400mg tablets,low,No supply risk signals were indicated in the available documents.,mhra-7aa02084a9,True,1,mhra-7aa02084a9,2026-12-07
 2027-01,Enalapril 10mg tablets,low,"The only available evidence is a low severity alert for an ingredient from an unknown company, which does not indicate a supply risk.",mhra-9c30cbb246,True,1,mhra-9c30cbb246,2026-11-12
 2027-01,Enalapril 2.5mg tablets,low,"The only available evidence is a low severity alert for an ingredient from an unknown company, which does not indicate a supply risk.",mhra-9c30cbb246,True,1,mhra-9c30cbb246,2026-11-12
 2027-01,Enalapril 20mg tablets,low,"The only available document indicates a low severity issue with a single manufacturer, and no stop or supply risk signal was raised.",mhra-9c30cbb246,True,1,mhra-9c30cbb246,2026-11-12

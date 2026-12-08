@@ -2071,3 +2071,10 @@ mhra-9c30cbb246,2026-11-12,uk_mhra_alert,hydrochlorothiazide,Valsartan 160mg / H
 mhra-7aa02084a9,2026-12-07,uk_mhra_alert,metronidazole,Metronidazole 0.75% cream,rule
 mhra-7aa02084a9,2026-12-07,uk_mhra_alert,metronidazole,Metronidazole 200mg tablets,rule
 mhra-7aa02084a9,2026-12-07,uk_mhra_alert,metronidazole,Metronidazole 400mg tablets,rule
+fdarc-33c2666df1,2026-12-02,fda_recall,oxycodone hydrochloride,Oxycodone 10mg/1ml solution for injection ampoules,rule
+fdarc-33c2666df1,2026-12-02,fda_recall,oxycodone hydrochloride,Oxycodone 5mg/5ml oral solution sugar free,rule
+fdarc-6117be83a7,2026-12-02,fda_recall,propranolol hydrochloride,Propranolol 160mg modified-release capsules,rule
+fdarc-6117be83a7,2026-12-02,fda_recall,propranolol hydrochloride,Propranolol 40mg tablets,rule
+fdarc-6117be83a7,2026-12-02,fda_recall,propranolol hydrochloride,Propranolol 50mg/5ml oral solution sugar free,rule
+fdarc-6117be83a7,2026-12-02,fda_recall,propranolol hydrochloride,Propranolol 80mg modified-release capsules,rule
+fdarc-6117be83a7,2026-12-02,fda_recall,propranolol hydrochloride,Propranolol 80mg tablets,rule

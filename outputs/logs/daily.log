@@ -1,7 +1,7 @@
   FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html)
   openFDA shortages: 185 documents since 2025-01-01
   openFDA recalls: 864 documents since 2025-01-01
-  openFDA shortages and recalls: 1 new
+  openFDA shortages and recalls: 0 new
   MHRA alerts: 106 since 2025-01-01
   MHRA alerts: 0 new
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}

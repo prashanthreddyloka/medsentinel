@@ -1,7 +1,7 @@
   FDA warning letters failed (HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html)
-  openFDA shortages: 185 documents since 2025-01-01
+  openFDA shortages: 187 documents since 2025-01-01
   openFDA recalls: 864 documents since 2025-01-01
-  openFDA shortages and recalls: 0 new
+  openFDA shortages and recalls: 4 new
   MHRA alerts: 106 since 2025-01-01
   MHRA alerts: 0 new
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}
@@ -15,8 +15,8 @@ cdsco_nsq: 0 documents
 eu_gmp_noncompliance: 11 documents
 uk_supply_notice: 22 documents
   saved notices: 0 new
-local-qwen2.5_7b / few_shot: 0 to do, 1329 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
-1329 documents, 1257 with ingredients, 576 linked to 534 UK products (2079 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
+local-qwen2.5_7b / few_shot: 0 to do, 1333 already done -> /home/runner/work/medsentinel/medsentinel/outputs/extractions/few_shot__local-qwen2.5_7b.jsonl
+1333 documents, 1261 with ingredients, 576 linked to 534 UK products (2079 links) -> /home/runner/work/medsentinel/medsentinel/outputs/linking/few_shot__local-qwen2.5_7b.csv
   2027-01: 264 products assessed (0 model calls so far)
 264 assessments, 0 new model calls -> /home/runner/work/medsentinel/medsentinel/outputs/watchlists/live__local-qwen2.5_7b.csv
   EPD months used: 2026-09, 2026-08, 2026-07, 2026-06

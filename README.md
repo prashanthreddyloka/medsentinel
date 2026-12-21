@@ -1,264 +1,475 @@
 # MedSentinel
 
-MedSentinel investigates whether regulatory notices can provide early warning of
-generic medicine shortages in England. The first phase builds the document
-collection and evaluates structured extraction against a hand-labelled sample.
+[Live Dashboard](https://medsentinel-nhs.streamlit.app)
 
-## Local setup
+MedSentinel explores whether regulatory notices can provide early warnings of generic medicine supply disruptions in England.
+
+The project uses manufacturing warning letters, regulatory notices, drug recalls and shortage reports to identify medicines that may receive price concessions in the coming months. It combines rule-based processing, large language models (LLMs) and historical price concession data to assess and evaluate these signals.
+
+Price concessions are used as an indicator of supply problems, rather than a complete record of medicine shortages.
+
+## How it works
+
+1. Collect notices from regulatory agencies.
+2. Extract information about manufacturers, active ingredients, manufacturing issues and potential supply disruptions.
+3. Match the extracted ingredients to medicines in the UK price concession archive.
+4. Assess product-level risk using historical regulatory evidence.
+5. Generate a monthly watchlist with supporting evidence.
+6. Evaluate the watchlist against historical price concessions.
+
+Structured sources are processed using rules. LLMs are used for document extraction and risk assessment.
+
+## Data sources
+
+| Source | Data |
+| --- | --- |
+| FDA | Drug manufacturing warning letters |
+| openFDA | Drug shortages and recalls of approved products |
+| EMA EudraGMDP | GMP non-compliance statements |
+| EMA | Medicine shortages catalogue |
+| UK Medicine Supply Notifications | Medicine supply disruptions |
+| MHRA | Medicine recalls and safety notifications |
+| CDSCO (India) | Failed-batch and quality alerts |
+| Community Pharmacy England | Historical price concessions |
+| NHSBSA | English Prescribing Dataset |
+
+### Initial dataset
+
+The initial data collection on 23 November 2026 included:
+
+- 93 FDA drug manufacturing warning letters issued between November 2025 and November 2026.
+- 9,628 price concession records covering 82 months.
+- 909 products in the price concession archive.
+- 100 documents selected for manual labelling.
+
+The 100-document evaluation sample consists of:
+
+| Document type | Count |
+| --- | ---: |
+| FDA warning letters | 67 |
+| EMA GMP non-compliance statements | 11 |
+| UK medicine supply notices | 22 |
+| Total | 100 |
+
+Price concession counts for November 2025 through October 2026 were checked against the Community Pharmacy England dashboard.
+
+## Installation
+
+Create a virtual environment and install the dependencies.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
+```
+
+On Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Run the tests:
+
+```bash
 python -m pytest -q
 ```
 
-## Week 1: data
+## Data collection
 
-### 1a. FDA warning letters (main source)
+### FDA warning letters
 
-Option A (recommended). On the FDA Warning Letters page, export the table to Excel, save it in
-`data/raw/fda/`, then:
+Download the Excel export from the FDA Warning Letters page and save it in `data/raw/fda/`.
 
 ```bash
 python -m medsentinel.collect_fda listing --from-export data/raw/fda/<file>.xlsx --since 2023-01-01
 ```
 
-The Excel export may not include letter web addresses. If `listing.csv` reports missing URLs,
-use Option B, which reads the same table from fda.gov and includes them:
+If the export does not contain the letter URLs, collect the listing directly from the FDA website.
 
 ```bash
 python -m medsentinel.collect_fda listing --from-web --since 2023-01-01
 ```
 
-Then download the letters (cached, so re-runs are fast):
+Download the letters:
 
 ```bash
 python -m medsentinel.collect_fda fetch --limit 300
 ```
 
-Only drug manufacturing (CGMP) letters from CDER are kept.
+Only CDER warning letters related to drug manufacturing (CGMP) are retained. Previously downloaded documents are cached.
 
-### 1b. EU and UK notices (saved by hand)
+The FDA feed and Excel export failed during the initial collection. The public warning letter table and individual letter pages were accessible, allowing the initial dataset to be collected and saved locally.
 
-Save EudraGMDP non-compliance reports, UK Medicine Supply Notifications or trade news as PDF,
-HTML or TXT files in a folder per source, plus an optional `index.csv` (`filename,date,title,url`):
+### EU and UK regulatory notices
 
-```
+Save downloaded PDF, HTML or TXT files in the corresponding directories:
+
+```text
 data/raw/manual/eu_gmp_noncompliance/
 data/raw/manual/uk_supply_notice/
 ```
+
+An optional `index.csv` can contain the following fields:
+
+```text
+filename,date,title,url
+```
+
+Run the local document collector:
 
 ```bash
 python -m medsentinel.collect_local
 ```
 
-Dates matter: the backtest later needs the date each notice was issued.
+Publication dates are required for determining which documents were available at the time of each historical forecast.
 
-### 1c. Price concession archive (ground truth)
+CDSCO alert PDFs can be saved in `data/raw/manual/cdsco_nsq/`.
 
-Download the archive spreadsheet from the Community Pharmacy England price concessions archive
-page into `data/raw/concessions/`, then:
+Other data sources are handled by the following modules:
+
+| Module | Source |
+| --- | --- |
+| `collect_openfda.py` | FDA shortages and recalls |
+| `collect_mhra.py` | MHRA notices |
+| `collect_ema.py` | EMA shortages |
+| `collect_cdsco.py` | CDSCO quality alerts |
+
+### Price concessions
+
+Download the historical price concession archive from Community Pharmacy England and save it in `data/raw/concessions/`.
 
 ```bash
 python -m medsentinel.collect_concessions data/raw/concessions/<file>.xlsx
 ```
 
-Compare the printed monthly counts with the CPE dashboard. If they differ, the spreadsheet
-layout has probably changed (see the notes at the top of `collect_concessions.py`).
+Compare the imported monthly counts with the CPE dashboard to check that the spreadsheet has been parsed correctly.
 
-### 1d. Hand-label 100 documents
+## Manual labelling
+
+Generate a sample of 100 documents:
 
 ```bash
 python -m medsentinel.labelling --n 100
 ```
 
-Fill in `data/labels/labels.csv`, following `LABELLING_GUIDE.md`. Each document's text is in
-`data/labels/to_read/`. Label **before** you look at any LLM output.
+Document text is saved in `data/labels/to_read/`, with the corresponding labels in `data/labels/labels.csv`.
 
-## Week 2: document extraction
+The labelling criteria are documented in [LABELLING_GUIDE.md](LABELLING_GUIDE.md).
 
-The command accepts `--model` or reads the model identifier from `MEDSENTINEL_MODEL`.
-Set the model separately for each provider before running the two prompt variants.
+Manual labelling is performed before reviewing model outputs to avoid introducing bias into the evaluation.
 
-- `local` sends requests to `/api/chat` on the service at `MEDSENTINEL_LOCAL_URL`,
-  which defaults to `http://localhost:11434`. The service must support JSON output.
-- `hosted` uses the HTTPS messages endpoint in `MEDSENTINEL_HOSTED_URL`. Set
-  `MEDSENTINEL_HOSTED_HEADERS` to a JSON object containing the authentication and
-  version headers required by the endpoint. The response must contain text blocks
-  in `content` and can include token counts in `usage`. Keep credentials in your shell environment and out of Git.
-- `mock` uses a fixed response to check the pipeline.
+## Document extraction
+
+The extraction stage compares zero-shot and few-shot prompts against manually labelled documents.
+
+Three model providers are supported:
+
+- `local`: Local model inference through Ollama or a compatible service.
+- `hosted`: Model inference through a hosted HTTPS API.
+- `mock`: Fixed responses for testing without running a model.
+
+### Configuration
+
+| Environment variable | Description |
+| --- | --- |
+| `MEDSENTINEL_MODEL` | Model identifier |
+| `MEDSENTINEL_LOCAL_URL` | Local inference service URL |
+| `MEDSENTINEL_HOSTED_URL` | Hosted API endpoint |
+| `MEDSENTINEL_HOSTED_HEADERS` | Authentication and API version headers |
+| `MEDSENTINEL_NUM_CTX` | Context window size, default 8192 |
+
+The model can also be specified using `--model`.
+
+For hosted inference, the API response must return text blocks in `content`. Token usage can optionally be returned in `usage`.
+
+API credentials should be stored in environment variables and excluded from version control.
+
+### Running extraction
+
+Test the pipeline without a model:
 
 ```bash
-# Dry run
 python -m medsentinel.extract --provider mock --labelled-only
+```
 
-# Compare both prompt variants for each configured provider
+Run local models:
+
+```bash
 python -m medsentinel.extract --provider local --prompt zero_shot --labelled-only
 python -m medsentinel.extract --provider local --prompt few_shot --labelled-only
+```
+
+Run hosted models:
+
+```bash
 python -m medsentinel.extract --provider hosted --prompt zero_shot --labelled-only
 python -m medsentinel.extract --provider hosted --prompt few_shot --labelled-only
+```
 
-# Score the saved runs against the hand labels
+Evaluate the saved outputs:
+
+```bash
 python -m medsentinel.score
 ```
 
-`outputs/scores/summary.csv` is your results table. Each `*__per_doc.csv` lists errors document by
-document, ready for the discussion in your report.
+The few-shot prompt contains examples from two FDA warning letters published in 2022. These documents are excluded from the evaluation sample.
 
-The few-shot prompts use excerpts from two FDA warning letters issued in 2022.
-The sampler excludes both source URLs from the hand-labelling set.
+For documents exceeding 12,000 characters, the beginning and ending sections are retained. Evidence quotations are checked against the text supplied to the model.
 
-For documents over 12,000 characters, extraction uses the opening and closing
-sections with an omission marker between them. The evidence check uses the same excerpt.
+### Extraction metrics
 
-## What each metric means
-
-| Metric | Meaning |
+| Metric | Description |
 | --- | --- |
-| `json_valid` | Share of replies that were valid JSON (after one retry) |
-| `company_acc`, `country_acc` | Exact match after normalising names |
-| `ingr_precision / recall / f1` | Ingredient names found, counted over all documents |
-| `problem_acc`, `severity_acc` | Category matches; `severity_within1` also accepts a neighbouring level |
-| `signal_precision / recall` | How well it spots documents that signal a supply interruption |
-| `grounded` | Share of evidence quotes found word for word in the text sent to the model |
-| `latency_s`, `tokens` | Speed and cost per document |
+| `json_valid` | Valid JSON response rate after one retry |
+| `company_acc` | Manufacturer identification accuracy |
+| `country_acc` | Country identification accuracy |
+| `ingr_precision` | Ingredient extraction precision |
+| `ingr_recall` | Ingredient extraction recall |
+| `ingr_f1` | Ingredient extraction F1 score |
+| `ingr_f1_lenient` | Ingredient F1 after removing strengths and salt names |
+| `problem_acc` | Manufacturing problem classification accuracy |
+| `severity_acc` | Severity classification accuracy |
+| `severity_within1` | Severity accuracy within one level |
+| `signal_precision` | Supply disruption signal precision |
+| `signal_recall` | Supply disruption signal recall |
+| `grounded` | Proportion of evidence quotations found in the supplied text |
+| `latency_s` | Processing time |
+| `tokens` | Token usage |
 
-## First live collection on 23 November 2026
+Extraction results are saved in:
 
-- The FDA feed failed from this machine and the browser's Excel export returned an FDA
-  site error. The public warning-letter table and individual pages worked in the browser.
-  The saved `data/raw/fda/listing.csv` lists the 93 CDER drug CGMP letters that were collected
-  from November 2025 through November 2026. The `fetch` command can reuse their cached
-  text in `data/raw/fda/letters/`.
-- The CPE archive produced 9,628 rows across 82 months. The monthly counts for November
-  2025 through October 2026 match the CPE dashboard.
-- The sample contains 67 FDA letters, 11 EMA GMP non-compliance statements and 22 UK
-  medicine supply notices. All 100 rows are ready for hand labelling.
-
-## More sources, prices and budgets (added 28 November 2026)
-
-| Source | Module | Collected | Read by |
-| --- | --- | --- | --- |
-| FDA drug shortages | `collect_openfda.py` | openFDA API, daily | rules (`structured.py`) |
-| FDA drug recalls (approved products only) | `collect_openfda.py` | openFDA API, daily | rules |
-| MHRA medicines recalls and notifications | `collect_mhra.py` | GOV.UK search API, daily | LLM |
-| EMA shortages catalogue | `collect_ema.py` | EMA Excel download, daily | rules |
-| India CDSCO failed-batch (NSQ) alerts | `collect_cdsco.py` | CDSCO site when reachable, or PDFs saved in `data/raw/manual/cdsco_nsq/` | rules |
-
-- **Rules for structured data, the LLM for text.** Sources that already state ingredient, company
-  and recall class are mapped by fixed rules. The LLM reads free-text documents and does all risk rating.
-- **No look-ahead.** openFDA and EMA give a shortage's status today. To keep the backtest honest,
-  each shortage counts as a warning on the date it was first published, and its later status is ignored.
-- **Prices** (`prices.py`, `data/processed/price_impact.csv`): concession history for every watched
-  product, plus an estimated extra NHS cost per month = (last concession unit price - normal unit
-  price) x monthly units dispensed in England, from the NHSBSA English Prescribing Dataset.
-- **Suggested actions** are prompts for a pharmacist ("check stock and line up alternatives"),
-  not instructions to stockpile.
-- **Budgets for slow servers.** The daily run reads at most 20 new documents with the LLM
-  (`--max-extract`) and makes at most 40 new risk ratings (`--max-calls`), strongest evidence first.
-  The rest are marked "pending" and done on later days.
-- **Not covered:** China NMPA (Chinese only, no download), Health Canada (login needed),
-  trade and shipping data, and which factory supplies which UK product (not published).
-
-## Online version (Streamlit Cloud + GitHub Actions)
-
-The dashboard runs online from a private GitHub repo, and updates itself every day:
-
-1. **GitHub Actions** (`.github/workflows/daily.yml`) runs at 06:17 UTC every day. It installs
-   Ollama with Qwen 2.5 7B (cached between runs), runs `python -m medsentinel.daily --collect`,
-   and commits the new data and results back to the repo. Failed runs are committed too, so the
-   dashboard shows what went wrong. Run it by hand: Actions > Daily MedSentinel update > Run workflow.
-2. **Streamlit Cloud** serves `app.py` at a public link and redeploys after each commit. Online,
-   the dashboard is read-only (the free server is too small for the model); its Pipeline monitor
-   tab shows the latest run's steps and log instead of a Run button.
-
-Limits worth stating in the report:
-- GitHub's free runners have no GPU. A daily run only reads new documents and re-rates products
-  whose evidence changed, which is quick; a full re-run of everything is best done in Colab.
-- Private repos get 2,000 free Actions minutes a month. The first run may take 1-2 hours; later
-  runs are much shorter.
-- FDA letters are collected automatically when fda.gov allows it. EU and UK notices are still
-  saved by hand into `data/raw/manual/`, and the concession archive is refreshed by hand.
-
-## Dashboard and daily updates (added 28 November 2026)
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
+```text
+outputs/scores/summary.csv
 ```
 
-It opens at http://localhost:8501 with five tabs:
+Document-level errors are available in the `*__per_doc.csv` files.
 
-| Tab | What it shows |
-| --- | --- |
-| What is this? | The problem, how MedSentinel works, a pipeline diagram, and how it is evaluated |
-| Watchlist | At-risk products for a chosen month, with reasons and the cited documents; how the live watchlist changed day by day |
-| Evidence feed | Every document, newest first, with what the LLM extracted; new documents per week |
-| Pipeline monitor | A "Run daily update" button, live progress (refreshes every 3 seconds), the live log and every stage's status |
-| Results | Extraction and backtest charts and tables, with a plain-English summary |
+## Product matching
 
-**Why daily updates but monthly forecasts?** NHS price concessions, which MedSentinel predicts
-and is checked against, are granted per calendar month. New evidence can appear on any day, so
-`python -m medsentinel.daily` runs daily: it reads new documents and re-rates next month's risk.
-Each run is saved to `outputs/watchlists/live_history.csv` for the day-by-day view.
+Extracted ingredients are matched against products in the UK price concession archive.
 
-On a laptop without a GPU, choose "Reuse few_shot, local-qwen2.5_7b" under Extraction, so only
-the risk rating needs a model. For a demo without any model, choose "mock" (its ratings are
-placeholders, not real assessments).
+The matching process normalises ingredient names by removing strengths and salt names.
 
-## Stages 3-5, backtest and results (added 28 November 2026)
+For example:
 
-| Stage | Module | What it does |
-| --- | --- | --- |
-| 3. Link | `link.py` | Matches extracted ingredients to the 909 UK products in the concession archive. Salt words and strengths are ignored ("lincomycin hydrochloride" = "lincomycin"); `--llm` lets the model match what the rules can't. |
-| 4. Assess | `assess.py` | For each forecast month, the LLM rates each linked product low / medium / high, using only evidence dated before that month (6-month lookback), and cites its sources. Citations are checked; answers are cached. |
-| 5. Watchlist | `assess.py` | The month's products rated high (or high and medium), with reasons and sources. |
-| Backtest | `backtest.py` | Compares watchlists with real concessions over the next 3 months, against three baselines: any mention, supply-signal rule and last month's list. Reports precision, lift over chance, new concessions caught and lead time. |
-| Oracle | `pipeline.py` | Re-runs stages 3-5 on your hand labels, to show how forecasting would do with perfect extraction. |
-| Results | `results.py` | Report tables (Markdown) and charts (PNG) in `outputs/results/`. |
+- Quetiapine 50mg → Quetiapine
+- Lincomycin hydrochloride → Lincomycin
 
-### Run everything
+Rule-based matching is used first. The `--llm` option allows the model to resolve matches that cannot be identified through rules.
 
-On a laptop without a GPU, use **`run_on_colab.ipynb`** (free T4 GPU, about 30-60 minutes):
-upload the notebook to Google Colab, choose Runtime > Change runtime type > T4 GPU, run all
-cells, and upload `medsentinel_for_colab.zip` when asked. It downloads `medsentinel_outputs.zip`
-at the end: unzip it over this project's `outputs/` folder.
+Product matching is implemented in `link.py`.
 
-On a machine with a suitable GPU:
+## Risk assessment
+
+Each matched product is assessed using regulatory evidence from the preceding six months.
+
+Products are assigned one of three risk levels:
+
+- Low
+- Medium
+- High
+
+The assessment includes the reason for the assigned risk level and the relevant source documents.
+
+Only evidence published before the forecast month is used. Model responses are cached, and cited documents are checked against the available evidence.
+
+The watchlist contains high-risk products, with an option to include medium-risk products.
+
+Suggested actions are intended for pharmacist review and are not recommendations to stockpile medicines.
+
+## Backtesting
+
+The backtest evaluates whether regulatory evidence can identify future price concessions before they occur.
+
+For a forecast month M:
+
+- A positive is a product receiving a price concession in M, M+1 or M+2.
+- A new positive is a product that receives a concession during this period but was absent from the concession list during the preceding three months.
+
+For openFDA and EMA shortage records, only the original publication date is used. Later shortage status information is excluded to prevent look-ahead bias.
+
+### Baselines
+
+The model-based watchlist is compared against three baselines:
+
+1. Any product mentioned in the collected regulatory documents.
+2. Products identified using a rule-based supply disruption signal.
+3. Products appearing on the previous month's concession list.
+
+### Evaluation metrics
+
+- Precision
+- Lift over the concession base rate
+- New concessions identified
+- Lead time
+
+Lift is calculated as:
+
+```text
+Lift = Precision / Base rate
+```
+
+A lift greater than 1 indicates better performance than selection at random.
+
+All forecast months are included in the evaluation, including months without available regulatory evidence.
+
+The pipeline can also use manual extraction labels instead of model-generated labels to evaluate how extraction errors affect forecasting performance.
+
+## Price impact
+
+Historical concession prices and NHSBSA prescribing data are used to estimate the potential additional monthly NHS cost for watched products.
+
+```text
+Estimated additional monthly cost =
+(Concession unit price - Normal unit price)
+× Monthly units dispensed in England
+```
+
+These figures are estimates rather than confirmed NHS expenditure.
+
+Results are saved in:
+
+```text
+data/processed/price_impact.csv
+```
+
+## Running the pipeline
+
+Run the complete pipeline with a local model:
 
 ```bash
 python -m medsentinel.pipeline --provider local --model qwen2.5:7b
 ```
 
-### Two fixes worth reporting
+The main pipeline modules are:
 
-- **Context window.** Ollama's default context window is far smaller than a 12,000-character
-  letter plus instructions, and Ollama shortens over-long prompts without an error. Requests
-  now set `num_ctx` to 8192 (`MEDSENTINEL_NUM_CTX`). The first `local-compact` runs were made
-  before this fix, so the model may have seen only part of each document.
-- **Lenient ingredient score.** `ingr_f1_lenient` ignores strengths and salt words, so
-  "Quetiapine 50mg" counts as "quetiapine". Report it beside the strict `ingr_f1`.
+| Module | Function |
+| --- | --- |
+| `extract.py` | Document extraction |
+| `score.py` | Extraction evaluation |
+| `link.py` | Ingredient and product matching |
+| `assess.py` | Risk assessment and watchlist generation |
+| `backtest.py` | Historical evaluation |
+| `prices.py` | Price and cost analysis |
+| `pipeline.py` | Pipeline execution |
+| `results.py` | Result tables and charts |
+| `daily.py` | Daily collection and risk updates |
 
-### What the backtest measures
+### Google Colab
 
-- A product is **positive** for forecast month M if it is on the concession list in M, M+1 or M+2.
-- It is a **new positive** if it was also off the list for the 3 months before M. New ones are
-  where an early warning adds value; last month's list can never catch them.
-- **Lift** = precision divided by the base rate. Above 1 means better than flagging at random.
-- Every forecast month counts, including months with no evidence.
-- Evidence covers only products named in the collected documents, so recall over all new
-  concessions is bound to be low. Precision and lift are the fair comparison.
+The pipeline can also be run using a GPU through [run_on_colab.ipynb](run_on_colab.ipynb).
 
-## Project layout
+1. Open the notebook in Google Colab.
+2. Select a T4 GPU runtime.
+3. Run the notebook cells.
+4. Upload `medsentinel_for_colab.zip` when prompted.
+5. Download `medsentinel_outputs.zip` after completion.
+6. Extract the results into the project's `outputs/` directory.
 
+## Dashboard
+
+The dashboard is available at:
+
+[https://medsentinel-nhs.streamlit.app](https://medsentinel-nhs.streamlit.app)
+
+The Streamlit dashboard contains five sections:
+
+| Section | Description |
+| --- | --- |
+| What is this? | Project overview and methodology |
+| Watchlist | Product risk ratings, supporting evidence and historical changes |
+| Evidence feed | Collected regulatory documents and extracted information |
+| Pipeline monitor | Pipeline progress, execution logs and status |
+| Results | Extraction metrics and historical backtest results |
+
+To run the dashboard locally:
+
+```bash
+streamlit run app.py
 ```
-medsentinel/      the code (one module per step)
-tests/            offline tests with synthetic data
-data/raw/         downloads, exactly as received
-data/processed/   documents.jsonl and concessions.csv
-data/labels/      your hand labels
-outputs/          extraction runs, scores, links, watchlists, backtests and results
-run_on_colab.ipynb  runs the whole pipeline on a free Colab GPU
-app.py            the dashboard (streamlit run app.py)
+
+Previously extracted results can be reused by selecting `Reuse few_shot, local-qwen2.5_7b` in the extraction settings.
+
+The mock provider is available for testing the dashboard without model inference. Mock risk ratings should not be interpreted as actual assessments.
+
+## Daily updates
+
+The pipeline collects new regulatory evidence daily and updates product risk assessments.
+
+Forecasts are generated monthly because NHS price concessions are issued by calendar month.
+
+```bash
+python -m medsentinel.daily --collect
+```
+
+Daily watchlist history is saved in:
+
+```text
+outputs/watchlists/live_history.csv
+```
+
+The default daily processing limits are:
+
+- 20 new document extractions (`--max-extract`)
+- 40 new risk assessments (`--max-calls`)
+
+Documents and assessments exceeding these limits are marked as pending and processed during subsequent runs.
+
+## Deployment
+
+The dashboard is deployed using Streamlit Cloud, with automated updates through GitHub Actions.
+
+The workflow is defined in:
+
+```text
+.github/workflows/daily.yml
+```
+
+The workflow runs daily at 06:17 UTC.
+
+Each run:
+
+1. Sets up Ollama with Qwen 2.5 7B.
+2. Collects new regulatory documents.
+3. Processes new evidence.
+4. Updates product risk assessments.
+5. Saves updated results and execution logs.
+6. Commits the changes to the repository.
+
+The workflow can also be triggered manually from GitHub Actions.
+
+The deployed dashboard is read-only. Model inference and daily processing run through GitHub Actions rather than directly on the Streamlit server.
+
+## Limitations
+
+- Price concessions are an indirect indicator of medicine supply problems and do not represent all confirmed shortages.
+- Regulatory notices do not cover every medicine or manufacturing facility supplying the UK.
+- The relationship between overseas manufacturing facilities and specific UK products is not always publicly available.
+- EU and UK notices require manual collection.
+- The price concession archive requires manual updates.
+- China NMPA, Health Canada, shipping and trade data are not currently included.
+- The forecasting coverage is limited to products that can be linked to collected regulatory evidence.
+- Earlier `local-compact` extraction runs may have been affected by Ollama's smaller default context window. The context window was subsequently increased to 8192 tokens.
+
+## Repository structure
+
+```text
+MedSentinel/
+├── medsentinel/           # Data collection, extraction and evaluation
+├── tests/                 # Offline tests using synthetic data
+├── data/
+│   ├── raw/               # Original source documents
+│   ├── processed/         # Processed datasets
+│   └── labels/            # Manually labelled documents
+├── outputs/
+│   ├── scores/            # Extraction evaluation
+│   ├── watchlists/        # Product watchlists
+│   └── results/           # Backtest tables and charts
+├── .github/workflows/     # Automated daily updates
+├── app.py                 # Streamlit dashboard
+├── requirements.txt       # Python dependencies
+├── LABELLING_GUIDE.md     # Manual labelling criteria
+├── run_on_colab.ipynb     # GPU execution notebook
+└── README.md
 ```

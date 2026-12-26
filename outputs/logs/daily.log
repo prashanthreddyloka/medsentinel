@@ -7,7 +7,7 @@
   EMA columns found: {'medicine': 'Medicine affected', 'substance': 'International non-proprietary name (INN) or common name', 'status': 'Supply shortage status', 'first_published': 'First published date', 'updated': 'Last updated date', 'url': 'Shortage URL'}
   EMA shortages: 30 since 2025-01-01 (of 87 rows)
   EMA shortages: 0 new
-  CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
+  CDSCO list page failed (ConnectTimeout); use --manual-only with saved PDFs
   CDSCO list page failed (ConnectionError); use --manual-only with saved PDFs
   CDSCO NSQ: 0 failed batches since 2025-01-01
   India CDSCO alerts: 0 new
